@@ -11,6 +11,8 @@ export type ClimbPick = {
   name: string; // clean name of the answer they gave
   note: string; // short explanation (AI-graded answers)
   source: "list" | "ai" | "none";
+  tries?: string[]; // wrong guesses before the final result
+  offline?: boolean; // true if the AI grader couldn't be reached for this guess
 };
 
 export async function gradeAnswer(prompt: ClimbPrompt, answer: string): Promise<ClimbPick> {
@@ -37,6 +39,6 @@ export async function gradeAnswer(prompt: ClimbPrompt, answer: string): Promise<
       source: "ai",
     };
   } catch {
-    return { answer: typed, tier: "wrong", name: typed, note: "Not on our list, and the AI grader couldn't be reached.", source: "none" };
+    return { answer: typed, tier: "wrong", name: typed, note: "", source: "none", offline: true };
   }
 }
