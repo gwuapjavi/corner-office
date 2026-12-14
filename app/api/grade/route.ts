@@ -109,3 +109,12 @@ export async function POST(request: Request) {
     return Response.json({ error: "grading-failed" }, { status: 502 });
   }
 }
+
+// Visit /api/grade in a browser to check the key is set up (never shows the key itself).
+export function GET() {
+  return Response.json({
+    ai_grader: process.env.ANTHROPIC_API_KEY
+      ? "key found. If grading still fails, check Vercel Logs for an error from /api/grade."
+      : "no key found. Add ANTHROPIC_API_KEY in Vercel, then redeploy.",
+  });
+}
