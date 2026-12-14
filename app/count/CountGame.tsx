@@ -4,12 +4,13 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Hud from "@/components/Hud";
 import NumberPad from "@/components/NumberPad";
 import ResultsPanel from "@/components/ResultsPanel";
+import TierStamp from "@/components/TierStamp";
 import TowerScene from "@/components/TowerScene";
 import { useInsets } from "@/components/useInsets";
 import { generateCountProblems, type CountProblem } from "@/lib/count/generate";
 import { COUNT_TIME_LIMIT, countTier } from "@/lib/count/scoring";
 import { getEasternDateKey } from "@/lib/date";
-import { floorReached, getTier, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
+import { floorReached, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
 type Feedback = { tier: TierId; answer: number };
@@ -157,7 +158,6 @@ export default function CountGame() {
 
   const problem = problems[index];
   const secondsLeft = Math.ceil(remaining);
-  const lastTier = feedback ? getTier(feedback.tier) : null;
 
   return (
     <div ref={containerRef} className="fixed inset-0 overflow-hidden">
@@ -176,24 +176,8 @@ export default function CountGame() {
       />
 
       {/* Big tier stamp over the tower after each answer */}
-      {lastTier && phase === "playing" && (
-        <div
-          key={index}
-          className="pointer-events-none absolute z-10 flex flex-col items-center"
-          style={{ top: HUD_HEIGHT + 12, left: insets.left, right: insets.right }}
-        >
-          <p
-            className="animate-stamp px-outline font-pixel text-[22px] uppercase sm:text-[30px]"
-            style={{ color: feedback?.tier === "wrong" ? "#ff5a6a" : lastTier.hex }}
-          >
-            {feedback?.tier === "wrong" ? "TIME!" : `${lastTier.name}!`}
-          </p>
-          {lastTier.points > 0 && (
-            <p className="animate-rise px-outline-sm mt-2 font-pixel text-[12px] text-gold">
-              +{lastTier.points / 10} FLOORS
-            </p>
-          )}
-        </div>
+      {feedback && phase === "playing" && (
+        <TierStamp key={index} tier={feedback.tier} top={HUD_HEIGHT + 12} left={insets.left} right={insets.right} />
       )}
 
       {/* The control panel: bottom on phones, right side on big screens */}

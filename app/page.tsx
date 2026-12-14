@@ -26,9 +26,11 @@ export default function Home() {
           <Link href="/count" className="px-btn block bg-gold py-3 text-center text-[14px] text-ink">
             DAILY COUNT
           </Link>
-          <button type="button" disabled className="px-btn bg-[#2b2552] py-3 text-[12px] text-[#e8e4ff]">
-            DAILY CLIMB · SOON
-          </button>
+          <p className="-mt-1 text-center text-[18px] leading-none text-[#8a84b8]">Mental math · 7 problems</p>
+          <Link href="/climb" className="px-btn block bg-[#8a5ce8] py-3 text-center text-[14px] text-white">
+            DAILY CLIMB
+          </Link>
+          <p className="-mt-1 text-center text-[18px] leading-none text-[#8a84b8]">IB technicals · 7 questions</p>
           <p className="text-center text-[18px] leading-none text-[#8a84b8]">
             New prompts every day at midnight ET
           </p>

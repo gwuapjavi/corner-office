@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { formatDateKey } from "@/lib/date";
 import { floorReached, getTier, MAX_FLOOR, type TierId } from "@/lib/tiers";
 import { nextZone, placeForFloor, zoneForFloor } from "@/lib/zones";
@@ -9,6 +9,7 @@ type Props = {
   modeName: string; // "Daily Count" or "Daily Climb"
   dateKey: string;
   tiers: TierId[];
+  children?: ReactNode; // optional breakdown under the tier row
 };
 
 export function buildShareText(modeName: string, dateKey: string, tiers: TierId[]): string {
@@ -18,7 +19,7 @@ export function buildShareText(modeName: string, dateKey: string, tiers: TierId[
   return `Corner Office · ${modeName} · ${formatDateKey(dateKey)}\nFloor ${floor}/${MAX_FLOOR} · ${zoneForFloor(floor).title}\n${squares}\n${url}`;
 }
 
-export default function ResultsPanel({ modeName, dateKey, tiers }: Props) {
+export default function ResultsPanel({ modeName, dateKey, tiers, children }: Props) {
   const [copied, setCopied] = useState(false);
   const floor = floorReached(tiers);
   const zone = zoneForFloor(floor);
@@ -65,6 +66,8 @@ export default function ResultsPanel({ modeName, dateKey, tiers }: Props) {
           );
         })}
       </div>
+
+      {children}
 
       <p className="text-[20px] leading-tight text-[#c8c2f0]">
         {next ? (
