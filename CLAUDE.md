@@ -72,3 +72,11 @@ This project uses a recent Next.js version. See `AGENTS.md` and check
 - Fonts: Press Start 2P (`font-pixel`) for labels/buttons/numbers, VT323 (`font-term`) for readable text. UI pieces are CSS classes in `app/globals.css` (`px-panel`, `px-btn`, `px-lcd`, `px-led`, `px-outline`).
 - Avoid: rounded cards, smooth gradients, SaaS dashboard look, stock imagery.
 - Dev-only preview of any floor: `/dev/tower?floor=42` (404s in production).
+
+## Questions (from Javi's sheet)
+- Source of truth is Javi's Google Sheet. He exports two CSVs into `data/sheet/` (any name containing "technical" or "quick" works; newest file wins).
+- `scripts/import-questions.mjs` turns them into `data/technicals.json` and `data/quick-numbers.json`. Run with `npm run import-questions`; it also runs on every build (`prebuild`), so Vercel always uses the CSVs in the repo. Bad rows are skipped and listed, never fatal.
+- Don't hand-edit the generated JSON. Aliases (abbreviations people type) live in `data/aliases.json`, keyed by answer text; aliases that collide with another answer on the same question are dropped automatically.
+- Status: only `checked` questions go in the daily rotation. If fewer than 7 technicals are checked, drafts fill in (needs-fix never used). Question ids come from the sheet's `#` column: never renumber after launch.
+- Sheet notes are passed to the AI grader as author notes.
+- Quick numbers are imported but not used by any mode yet.

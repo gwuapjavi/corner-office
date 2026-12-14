@@ -21,7 +21,7 @@ type Grade = z.infer<typeof GradeSchema>;
 
 const SYSTEM = `You grade answers in Corner Office, a daily quiz for college students recruiting for investment banking.
 
-Each question asks the player to name one example of something. You get the question, the accepted answers grouped by depth tier, and the player's answer.
+Each question asks the player to name one example of something. You get the question, the accepted answers grouped by depth tier, sometimes notes from the question's author (trust these, they explain edge cases), and the player's answer.
 
 Decide whether the player's answer is a correct, specific example that an investment banker would accept for this exact question.
 - Be generous with typos, abbreviations, slang and wording. Judge what they meant.
@@ -87,7 +87,7 @@ export async function POST(request: Request) {
       messages: [
         {
           role: "user",
-          content: `<question>${prompt.prompt}</question>\n<accepted_answers>\n${accepted}\n</accepted_answers>\n<player_answer>${safeAnswer}</player_answer>`,
+          content: `<question>${prompt.prompt}</question>\n<accepted_answers>\n${accepted}\n</accepted_answers>\n${prompt.notes ? `<author_notes>${prompt.notes}</author_notes>\n` : ""}<player_answer>${safeAnswer}</player_answer>`,
         },
       ],
     });

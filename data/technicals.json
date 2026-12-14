@@ -1,0 +1,3787 @@
+[
+  {
+    "id": "T001",
+    "prompt": "Name a non-cash item added back to net income in cash flow from operations.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Depreciation",
+        "Amortization"
+      ],
+      "intern": [
+        "Stock-based compensation",
+        "Impairment"
+      ],
+      "analyst": [
+        "Deferred taxes",
+        "Asset write-down"
+      ],
+      "vp": [
+        "Loss on sale of assets",
+        "Unrealized loss on investments"
+      ],
+      "cornerOffice": [
+        "Amortization of debt issuance costs",
+        "PIK interest",
+        "Equity-method losses"
+      ]
+    },
+    "aliases": {
+      "Depreciation": [
+        "D&A",
+        "depreciation and amortization",
+        "depreciation expense"
+      ],
+      "Amortization": [
+        "amortization of intangibles",
+        "amortization expense"
+      ],
+      "Stock-based compensation": [
+        "SBC",
+        "stock comp",
+        "share-based compensation",
+        "stock based comp"
+      ],
+      "Impairment": [
+        "goodwill impairment",
+        "asset impairment",
+        "impairment charge"
+      ],
+      "Deferred taxes": [
+        "deferred tax",
+        "deferred tax expense",
+        "deferred income taxes"
+      ],
+      "Asset write-down": [
+        "write-down",
+        "writedown",
+        "write-off",
+        "asset writedown"
+      ],
+      "Loss on sale of assets": [
+        "loss on sale",
+        "loss on sale of PP&E",
+        "loss on disposal"
+      ],
+      "Unrealized loss on investments": [
+        "unrealized loss",
+        "unrealized losses"
+      ],
+      "Amortization of debt issuance costs": [
+        "amortization of financing fees",
+        "amortization of deferred financing fees",
+        "debt issuance cost amortization",
+        "amortization of DFC"
+      ],
+      "PIK interest": [
+        "PIK",
+        "paid-in-kind interest",
+        "payment in kind interest",
+        "payment in kind"
+      ],
+      "Equity-method losses": [
+        "equity method loss",
+        "losses from equity method investments",
+        "equity investment losses"
+      ]
+    },
+    "status": "draft",
+    "notes": "Gains get subtracted, so \"gain on sale\" scores 0."
+  },
+  {
+    "id": "T002",
+    "prompt": "Name a current asset.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Cash",
+        "Accounts receivable",
+        "Inventory"
+      ],
+      "intern": [
+        "Prepaid expenses",
+        "Short-term investments",
+        "Marketable securities"
+      ],
+      "analyst": [
+        "Other current assets",
+        "Notes receivable"
+      ],
+      "vp": [
+        "Assets held for sale",
+        "Restricted cash"
+      ],
+      "cornerOffice": [
+        "Contract assets",
+        "Income taxes receivable"
+      ]
+    },
+    "aliases": {
+      "Cash": [
+        "cash and cash equivalents",
+        "cash and equivalents"
+      ],
+      "Accounts receivable": [
+        "AR",
+        "A/R",
+        "receivables"
+      ],
+      "Inventory": [
+        "inventories"
+      ],
+      "Prepaid expenses": [
+        "prepaids",
+        "prepaid"
+      ],
+      "Short-term investments": [
+        "ST investments",
+        "short term securities"
+      ],
+      "Marketable securities": [
+        "securities"
+      ],
+      "Assets held for sale": [
+        "held for sale"
+      ],
+      "Contract assets": [
+        "unbilled receivables",
+        "unbilled revenue"
+      ],
+      "Income taxes receivable": [
+        "taxes receivable",
+        "tax receivable"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T003",
+    "prompt": "Name a current liability.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Accounts payable",
+        "Accrued expenses"
+      ],
+      "intern": [
+        "Short-term debt",
+        "Current portion of long-term debt"
+      ],
+      "analyst": [
+        "Deferred revenue",
+        "Income taxes payable"
+      ],
+      "vp": [
+        "Accrued wages",
+        "Dividends payable"
+      ],
+      "cornerOffice": [
+        "Current operating lease liability",
+        "Customer deposits"
+      ]
+    },
+    "aliases": {
+      "Accounts payable": [
+        "AP",
+        "A/P",
+        "payables"
+      ],
+      "Accrued expenses": [
+        "accrued liabilities",
+        "accruals"
+      ],
+      "Short-term debt": [
+        "ST debt",
+        "short-term borrowings",
+        "current debt"
+      ],
+      "Current portion of long-term debt": [
+        "current portion of debt",
+        "current portion of LTD",
+        "CPLTD"
+      ],
+      "Deferred revenue": [
+        "unearned revenue",
+        "DR"
+      ],
+      "Income taxes payable": [
+        "taxes payable",
+        "tax payable"
+      ],
+      "Accrued wages": [
+        "accrued salaries",
+        "wages payable",
+        "accrued compensation"
+      ],
+      "Current operating lease liability": [
+        "current lease liability",
+        "current operating lease"
+      ],
+      "Customer deposits": [
+        "deposits"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T004",
+    "prompt": "Name a line item in shareholders' equity.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Common stock",
+        "Retained earnings"
+      ],
+      "intern": [
+        "Additional paid-in capital",
+        "Treasury stock"
+      ],
+      "analyst": [
+        "Accumulated other comprehensive income"
+      ],
+      "vp": [
+        "Preferred stock"
+      ],
+      "cornerOffice": [
+        "Noncontrolling interest"
+      ]
+    },
+    "aliases": {
+      "Common stock": [
+        "common shares",
+        "common equity"
+      ],
+      "Additional paid-in capital": [
+        "APIC",
+        "paid-in capital"
+      ],
+      "Treasury stock": [
+        "treasury shares"
+      ],
+      "Accumulated other comprehensive income": [
+        "AOCI",
+        "other comprehensive income",
+        "OCI"
+      ],
+      "Preferred stock": [
+        "preferred",
+        "preferreds",
+        "pref",
+        "preferred shares"
+      ],
+      "Noncontrolling interest": [
+        "NCI",
+        "minority interest",
+        "non-controlling interest"
+      ]
+    },
+    "status": "draft",
+    "notes": "Preferred is sometimes shown outside equity (mezzanine). Still accept it."
+  },
+  {
+    "id": "T005",
+    "prompt": "Name a working capital item.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Accounts receivable",
+        "Inventory",
+        "Accounts payable"
+      ],
+      "intern": [
+        "Accrued expenses",
+        "Prepaid expenses"
+      ],
+      "analyst": [
+        "Deferred revenue"
+      ],
+      "vp": [
+        "Income taxes payable",
+        "Other current liabilities"
+      ],
+      "cornerOffice": [
+        "Customer deposits",
+        "Contract assets"
+      ]
+    },
+    "aliases": {
+      "Accounts receivable": [
+        "AR",
+        "A/R",
+        "receivables"
+      ],
+      "Inventory": [
+        "inventories"
+      ],
+      "Accounts payable": [
+        "AP",
+        "A/P",
+        "payables"
+      ],
+      "Accrued expenses": [
+        "accrued liabilities",
+        "accruals"
+      ],
+      "Prepaid expenses": [
+        "prepaids",
+        "prepaid"
+      ],
+      "Deferred revenue": [
+        "unearned revenue",
+        "DR"
+      ],
+      "Income taxes payable": [
+        "taxes payable",
+        "tax payable"
+      ],
+      "Customer deposits": [
+        "deposits"
+      ],
+      "Contract assets": [
+        "unbilled receivables",
+        "unbilled revenue"
+      ]
+    },
+    "status": "draft",
+    "notes": "Cash and short-term debt are usually left out of operating working capital."
+  },
+  {
+    "id": "T006",
+    "prompt": "Name a cash flow from investing activities.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Capital expenditures"
+      ],
+      "intern": [
+        "Acquisitions",
+        "Sale of PP&E"
+      ],
+      "analyst": [
+        "Purchase of investments",
+        "Sale of investments"
+      ],
+      "vp": [
+        "Capitalized software",
+        "Divestiture proceeds"
+      ],
+      "cornerOffice": [
+        "Loans made to other companies",
+        "Purchase of intangibles"
+      ]
+    },
+    "aliases": {
+      "Capital expenditures": [
+        "capex",
+        "purchase of PP&E",
+        "purchases of PP&E"
+      ],
+      "Acquisitions": [
+        "M&A",
+        "buying companies",
+        "acquiring a company"
+      ],
+      "Sale of PP&E": [
+        "proceeds from sale of PP&E",
+        "asset sales",
+        "selling PP&E"
+      ],
+      "Purchase of investments": [
+        "buying investments",
+        "purchase of securities"
+      ],
+      "Sale of investments": [
+        "selling investments",
+        "proceeds from sale of investments"
+      ],
+      "Capitalized software": [
+        "capitalized software development costs",
+        "capitalized software costs"
+      ],
+      "Divestiture proceeds": [
+        "divestitures",
+        "divestiture",
+        "sale of a business"
+      ],
+      "Loans made to other companies": [
+        "loans to other companies",
+        "issuing loans",
+        "loans made"
+      ],
+      "Purchase of intangibles": [
+        "buying intangibles",
+        "purchase of intangible assets"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T007",
+    "prompt": "Name a cash flow from financing activities.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Issuing debt",
+        "Repaying debt"
+      ],
+      "intern": [
+        "Issuing stock",
+        "Dividends paid",
+        "Share buybacks"
+      ],
+      "analyst": [
+        "Revolver draws or repayments"
+      ],
+      "vp": [
+        "Debt issuance costs paid",
+        "Finance lease principal payments"
+      ],
+      "cornerOffice": [
+        "Taxes paid on net share settlement",
+        "Contingent consideration payments"
+      ]
+    },
+    "aliases": {
+      "Issuing debt": [
+        "debt issuance",
+        "borrowing",
+        "raising debt",
+        "issue debt"
+      ],
+      "Repaying debt": [
+        "debt repayment",
+        "paying down debt",
+        "repay debt"
+      ],
+      "Issuing stock": [
+        "stock issuance",
+        "equity issuance",
+        "issuing equity",
+        "issue stock"
+      ],
+      "Dividends paid": [
+        "dividends",
+        "paying dividends"
+      ],
+      "Share buybacks": [
+        "buybacks",
+        "stock buybacks",
+        "share repurchases",
+        "stock repurchases",
+        "repurchases"
+      ],
+      "Revolver draws or repayments": [
+        "revolver draws",
+        "revolver repayments",
+        "revolver",
+        "drawing on the revolver"
+      ],
+      "Debt issuance costs paid": [
+        "debt issuance costs",
+        "financing fees paid"
+      ],
+      "Finance lease principal payments": [
+        "finance lease payments",
+        "capital lease payments"
+      ],
+      "Taxes paid on net share settlement": [
+        "net share settlement",
+        "withholding taxes on RSUs"
+      ],
+      "Contingent consideration payments": [
+        "earnout payments",
+        "contingent consideration",
+        "earnout"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T008",
+    "prompt": "Name a reason EBITDA can be misleading.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Ignores capex"
+      ],
+      "intern": [
+        "Ignores working capital",
+        "Ignores interest"
+      ],
+      "analyst": [
+        "Ignores taxes",
+        "Aggressive adjusted EBITDA add-backs"
+      ],
+      "vp": [
+        "Excludes stock-based comp",
+        "Lease accounting differences"
+      ],
+      "cornerOffice": [
+        "Capitalized costs hide real spending",
+        "\"One-time\" costs that recur"
+      ]
+    },
+    "aliases": {
+      "Ignores capex": [
+        "excludes capex",
+        "doesn't include capex",
+        "no capex"
+      ],
+      "Ignores working capital": [
+        "excludes working capital",
+        "ignores NWC",
+        "no working capital"
+      ],
+      "Ignores interest": [
+        "excludes interest",
+        "ignores interest expense"
+      ],
+      "Ignores taxes": [
+        "excludes taxes"
+      ],
+      "Aggressive adjusted EBITDA add-backs": [
+        "adjusted EBITDA",
+        "add-backs",
+        "aggressive add-backs"
+      ],
+      "Excludes stock-based comp": [
+        "ignores SBC",
+        "excludes SBC",
+        "ignores stock-based comp",
+        "ignores stock-based compensation"
+      ],
+      "Lease accounting differences": [
+        "lease accounting",
+        "leases"
+      ],
+      "Capitalized costs hide real spending": [
+        "capitalized costs",
+        "capitalizing costs"
+      ],
+      "\"One-time\" costs that recur": [
+        "one-time costs",
+        "recurring one-time costs",
+        "non-recurring costs that recur"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T009",
+    "prompt": "Name a valuation methodology.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "DCF",
+        "Trading comps"
+      ],
+      "intern": [
+        "Precedent transactions"
+      ],
+      "analyst": [
+        "LBO analysis"
+      ],
+      "vp": [
+        "Sum-of-the-parts",
+        "Dividend discount model"
+      ],
+      "cornerOffice": [
+        "Liquidation analysis",
+        "52-week trading range",
+        "Analyst price targets"
+      ]
+    },
+    "aliases": {
+      "DCF": [
+        "discounted cash flow",
+        "discounted cash flow analysis"
+      ],
+      "Trading comps": [
+        "comps",
+        "comparable companies",
+        "comparable company analysis",
+        "public comps",
+        "trading comparables"
+      ],
+      "Precedent transactions": [
+        "precedents",
+        "transaction comps",
+        "deal comps",
+        "precedent transaction analysis"
+      ],
+      "LBO analysis": [
+        "LBO",
+        "leveraged buyout",
+        "leveraged buyout analysis"
+      ],
+      "Sum-of-the-parts": [
+        "SOTP"
+      ],
+      "Dividend discount model": [
+        "DDM"
+      ],
+      "Liquidation analysis": [
+        "liquidation value",
+        "liquidation"
+      ],
+      "52-week trading range": [
+        "52-week range",
+        "52 week high low",
+        "52-week high/low"
+      ],
+      "Analyst price targets": [
+        "price targets",
+        "broker price targets",
+        "street price targets"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T010",
+    "prompt": "Name a valuation multiple.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "EV/EBITDA",
+        "P/E"
+      ],
+      "intern": [
+        "EV/Revenue",
+        "EV/EBIT"
+      ],
+      "analyst": [
+        "Price/Book",
+        "PEG ratio"
+      ],
+      "vp": [
+        "EV/Unlevered FCF",
+        "Price/Free cash flow"
+      ],
+      "cornerOffice": [
+        "EV/EBITDAR",
+        "Price/Tangible book value",
+        "EV/ARR"
+      ]
+    },
+    "aliases": {
+      "EV/EBITDA": [
+        "EBITDA multiple",
+        "enterprise value to EBITDA",
+        "EV to EBITDA"
+      ],
+      "P/E": [
+        "PE",
+        "PE ratio",
+        "P/E ratio",
+        "price to earnings",
+        "price/earnings"
+      ],
+      "EV/Revenue": [
+        "EV/Sales",
+        "revenue multiple",
+        "EV to revenue",
+        "EV to sales"
+      ],
+      "EV/EBIT": [
+        "EV to EBIT",
+        "EBIT multiple"
+      ],
+      "Price/Book": [
+        "P/B",
+        "P/BV",
+        "price to book"
+      ],
+      "PEG ratio": [
+        "PEG"
+      ],
+      "EV/Unlevered FCF": [
+        "EV/UFCF",
+        "EV/FCF",
+        "EV to unlevered free cash flow"
+      ],
+      "Price/Free cash flow": [
+        "P/FCF",
+        "price to free cash flow"
+      ],
+      "EV/EBITDAR": [
+        "EBITDAR multiple"
+      ],
+      "Price/Tangible book value": [
+        "P/TBV",
+        "price to tangible book"
+      ],
+      "EV/ARR": [
+        "ARR multiple"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T011",
+    "prompt": "Name something you add to equity value to get enterprise value.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Debt"
+      ],
+      "intern": [
+        "Preferred stock",
+        "Noncontrolling interest"
+      ],
+      "analyst": [
+        "Finance leases"
+      ],
+      "vp": [
+        "Unfunded pension obligations",
+        "Operating lease liabilities"
+      ],
+      "cornerOffice": [
+        "Out-of-the-money convertible bonds",
+        "Contingent liabilities"
+      ]
+    },
+    "aliases": {
+      "Debt": [
+        "total debt",
+        "net debt"
+      ],
+      "Preferred stock": [
+        "preferred",
+        "preferreds",
+        "pref",
+        "preferred shares"
+      ],
+      "Noncontrolling interest": [
+        "NCI",
+        "minority interest",
+        "non-controlling interest"
+      ],
+      "Finance leases": [
+        "capital leases",
+        "finance lease liabilities"
+      ],
+      "Unfunded pension obligations": [
+        "unfunded pension",
+        "underfunded pension",
+        "pension deficit",
+        "pension liabilities"
+      ],
+      "Operating lease liabilities": [
+        "operating leases",
+        "operating lease"
+      ],
+      "Out-of-the-money convertible bonds": [
+        "OTM convertibles",
+        "convertible bonds",
+        "convertible debt",
+        "convertibles",
+        "out of the money convertibles"
+      ],
+      "Contingent liabilities": [
+        "contingencies",
+        "litigation liabilities"
+      ]
+    },
+    "status": "draft",
+    "notes": "Operating leases only get added if the multiple uses EBITDAR or post-lease EBITDA. Worth a tooltip."
+  },
+  {
+    "id": "T012",
+    "prompt": "Name something you subtract from equity value to get enterprise value.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Cash"
+      ],
+      "intern": [
+        "Short-term investments"
+      ],
+      "analyst": [
+        "Equity-method investments"
+      ],
+      "vp": [
+        "Non-core assets",
+        "Assets held for sale"
+      ],
+      "cornerOffice": [
+        "Net operating losses"
+      ]
+    },
+    "aliases": {
+      "Cash": [
+        "cash and cash equivalents",
+        "cash and equivalents"
+      ],
+      "Short-term investments": [
+        "ST investments",
+        "short term securities"
+      ],
+      "Equity-method investments": [
+        "equity investments",
+        "equity interests"
+      ],
+      "Non-core assets": [
+        "noncore assets"
+      ],
+      "Assets held for sale": [
+        "held for sale"
+      ],
+      "Net operating losses": [
+        "NOL",
+        "NOLs"
+      ]
+    },
+    "status": "draft",
+    "notes": "NOL treatment is debated. Keep it but explain in the reveal."
+  },
+  {
+    "id": "T013",
+    "prompt": "Name an input to WACC.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Cost of equity",
+        "Cost of debt"
+      ],
+      "intern": [
+        "Tax rate",
+        "Capital structure weights"
+      ],
+      "analyst": [
+        "Beta",
+        "Risk-free rate"
+      ],
+      "vp": [
+        "Equity risk premium"
+      ],
+      "cornerOffice": [
+        "Size premium",
+        "Country risk premium",
+        "Cost of preferred stock"
+      ]
+    },
+    "aliases": {
+      "Cost of equity": [
+        "Ke",
+        "Re",
+        "required return on equity"
+      ],
+      "Cost of debt": [
+        "Kd",
+        "Rd",
+        "interest rate on debt"
+      ],
+      "Tax rate": [
+        "taxes",
+        "marginal tax rate"
+      ],
+      "Capital structure weights": [
+        "weights",
+        "capital structure",
+        "debt to equity ratio",
+        "D/E",
+        "weight of debt",
+        "weight of equity"
+      ],
+      "Risk-free rate": [
+        "Rf",
+        "risk free",
+        "treasury yield",
+        "10-year treasury"
+      ],
+      "Equity risk premium": [
+        "ERP",
+        "market risk premium",
+        "MRP"
+      ],
+      "Size premium": [
+        "small cap premium",
+        "size"
+      ],
+      "Country risk premium": [
+        "CRP",
+        "country risk"
+      ],
+      "Cost of preferred stock": [
+        "cost of preferred",
+        "cost of preferred equity"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T014",
+    "prompt": "Name an assumption in a DCF.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Revenue growth",
+        "WACC"
+      ],
+      "intern": [
+        "Terminal growth rate",
+        "Exit multiple",
+        "EBITDA margin"
+      ],
+      "analyst": [
+        "Capex",
+        "Change in working capital",
+        "Tax rate"
+      ],
+      "vp": [
+        "D&A as % of revenue",
+        "Length of projection period"
+      ],
+      "cornerOffice": [
+        "Mid-year convention",
+        "Stub period",
+        "Stock-based comp treatment"
+      ]
+    },
+    "aliases": {
+      "Revenue growth": [
+        "growth rate",
+        "sales growth",
+        "top-line growth"
+      ],
+      "WACC": [
+        "discount rate",
+        "weighted average cost of capital"
+      ],
+      "Terminal growth rate": [
+        "perpetuity growth rate",
+        "long-term growth rate",
+        "TGR",
+        "terminal growth"
+      ],
+      "Exit multiple": [
+        "terminal multiple"
+      ],
+      "Capex": [
+        "capital expenditures",
+        "capital expenditure"
+      ],
+      "Change in working capital": [
+        "working capital",
+        "NWC",
+        "change in NWC"
+      ],
+      "Tax rate": [
+        "taxes",
+        "marginal tax rate"
+      ],
+      "D&A as % of revenue": [
+        "D&A",
+        "depreciation"
+      ],
+      "Length of projection period": [
+        "projection period",
+        "forecast period",
+        "number of years"
+      ],
+      "Mid-year convention": [
+        "mid-year discounting"
+      ],
+      "Stub period": [
+        "stub"
+      ],
+      "Stock-based comp treatment": [
+        "SBC",
+        "SBC treatment",
+        "stock-based comp",
+        "stock-based compensation"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T015",
+    "prompt": "Name a reason two similar companies trade at different multiples.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Growth"
+      ],
+      "intern": [
+        "Margins",
+        "Size"
+      ],
+      "analyst": [
+        "Risk",
+        "Market share"
+      ],
+      "vp": [
+        "Return on invested capital",
+        "Recurring revenue",
+        "Leverage"
+      ],
+      "cornerOffice": [
+        "Trading liquidity",
+        "Governance",
+        "Takeover speculation",
+        "Geographic mix"
+      ]
+    },
+    "aliases": {
+      "Growth": [
+        "growth rate",
+        "revenue growth",
+        "growth prospects"
+      ],
+      "Margins": [
+        "profitability"
+      ],
+      "Size": [
+        "company size",
+        "scale"
+      ],
+      "Risk": [
+        "riskiness"
+      ],
+      "Market share": [
+        "market position"
+      ],
+      "Return on invested capital": [
+        "ROIC"
+      ],
+      "Recurring revenue": [
+        "revenue quality",
+        "subscription revenue"
+      ],
+      "Leverage": [
+        "debt",
+        "capital structure"
+      ],
+      "Trading liquidity": [
+        "liquidity",
+        "trading volume",
+        "float"
+      ],
+      "Governance": [
+        "corporate governance",
+        "management quality"
+      ],
+      "Takeover speculation": [
+        "M&A speculation",
+        "takeover rumors",
+        "takeover premium"
+      ],
+      "Geographic mix": [
+        "geography",
+        "geographic exposure",
+        "international exposure"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T016",
+    "prompt": "Name something that raises a company's cost of equity.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Higher beta"
+      ],
+      "intern": [
+        "Higher risk-free rate",
+        "More leverage"
+      ],
+      "analyst": [
+        "Higher equity risk premium"
+      ],
+      "vp": [
+        "Smaller company size",
+        "Cyclical revenue"
+      ],
+      "cornerOffice": [
+        "Country risk",
+        "Illiquid stock"
+      ]
+    },
+    "aliases": {
+      "Higher beta": [
+        "beta",
+        "high beta",
+        "increase in beta"
+      ],
+      "Higher risk-free rate": [
+        "risk-free rate",
+        "higher interest rates",
+        "higher treasury yields"
+      ],
+      "More leverage": [
+        "higher leverage",
+        "more debt",
+        "leverage"
+      ],
+      "Higher equity risk premium": [
+        "ERP",
+        "equity risk premium",
+        "higher ERP"
+      ],
+      "Smaller company size": [
+        "smaller company",
+        "small cap",
+        "size"
+      ],
+      "Cyclical revenue": [
+        "cyclicality",
+        "cyclical business"
+      ],
+      "Illiquid stock": [
+        "illiquidity",
+        "low liquidity"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T017",
+    "prompt": "Name a metric used to value a SaaS company.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Revenue growth",
+        "EV/Revenue"
+      ],
+      "intern": [
+        "ARR",
+        "Rule of 40"
+      ],
+      "analyst": [
+        "Net revenue retention",
+        "Gross margin"
+      ],
+      "vp": [
+        "CAC payback",
+        "LTV/CAC"
+      ],
+      "cornerOffice": [
+        "Magic number",
+        "Gross revenue retention",
+        "Remaining performance obligations"
+      ]
+    },
+    "aliases": {
+      "Revenue growth": [
+        "growth rate",
+        "sales growth",
+        "top-line growth"
+      ],
+      "EV/Revenue": [
+        "EV/Sales",
+        "revenue multiple",
+        "EV to revenue",
+        "EV to sales"
+      ],
+      "ARR": [
+        "annual recurring revenue"
+      ],
+      "Rule of 40": [
+        "rule of forty"
+      ],
+      "Net revenue retention": [
+        "NRR",
+        "net dollar retention",
+        "NDR"
+      ],
+      "Gross margin": [
+        "gross profit margin"
+      ],
+      "CAC payback": [
+        "CAC payback period",
+        "payback period"
+      ],
+      "LTV/CAC": [
+        "LTV to CAC",
+        "lifetime value to CAC"
+      ],
+      "Gross revenue retention": [
+        "GRR",
+        "gross dollar retention",
+        "GDR"
+      ],
+      "Remaining performance obligations": [
+        "RPO",
+        "cRPO"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T018",
+    "prompt": "Name a source of funds in an LBO.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Sponsor equity",
+        "Term loan"
+      ],
+      "intern": [
+        "High-yield bonds",
+        "Revolver"
+      ],
+      "analyst": [
+        "Mezzanine debt",
+        "Existing cash"
+      ],
+      "vp": [
+        "Management rollover",
+        "Seller note"
+      ],
+      "cornerOffice": [
+        "Preferred equity",
+        "PIK notes",
+        "Sale-leaseback proceeds"
+      ]
+    },
+    "aliases": {
+      "Sponsor equity": [
+        "equity",
+        "PE equity",
+        "sponsor equity contribution",
+        "equity contribution"
+      ],
+      "Term loan": [
+        "TL",
+        "bank debt"
+      ],
+      "High-yield bonds": [
+        "HY bonds",
+        "high yield",
+        "junk bonds",
+        "high-yield debt",
+        "HY"
+      ],
+      "Revolver": [
+        "revolving credit facility",
+        "RCF",
+        "revolving credit"
+      ],
+      "Mezzanine debt": [
+        "mezz",
+        "mezzanine"
+      ],
+      "Existing cash": [
+        "cash on balance sheet",
+        "excess cash",
+        "cash"
+      ],
+      "Management rollover": [
+        "rollover",
+        "rollover equity",
+        "management equity"
+      ],
+      "Seller note": [
+        "seller financing",
+        "vendor note",
+        "vendor financing"
+      ],
+      "Preferred equity": [
+        "preferred stock",
+        "preferred",
+        "pref"
+      ],
+      "PIK notes": [
+        "PIK",
+        "PIK debt"
+      ],
+      "Sale-leaseback proceeds": [
+        "sale-leaseback",
+        "sale leaseback"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T019",
+    "prompt": "Name a use of funds in an LBO.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Purchase price of equity"
+      ],
+      "intern": [
+        "Refinancing existing debt"
+      ],
+      "analyst": [
+        "Advisory and transaction fees"
+      ],
+      "vp": [
+        "Financing fees",
+        "Cash to balance sheet"
+      ],
+      "cornerOffice": [
+        "Prepayment penalties",
+        "Change-of-control payments"
+      ]
+    },
+    "aliases": {
+      "Purchase price of equity": [
+        "purchase price",
+        "equity purchase price",
+        "buying the equity"
+      ],
+      "Refinancing existing debt": [
+        "refinancing debt",
+        "refinance debt",
+        "paying off existing debt",
+        "refinancing"
+      ],
+      "Advisory and transaction fees": [
+        "transaction fees",
+        "advisory fees",
+        "M&A fees",
+        "deal fees"
+      ],
+      "Financing fees": [
+        "debt financing fees",
+        "financing costs"
+      ],
+      "Cash to balance sheet": [
+        "minimum cash",
+        "cash to B/S"
+      ],
+      "Prepayment penalties": [
+        "prepayment premiums",
+        "make-whole premium",
+        "call premium"
+      ],
+      "Change-of-control payments": [
+        "CoC payments"
+      ]
+    },
+    "status": "draft",
+    "notes": "Fewest answers of the batch. Might be too narrow for 30 seconds."
+  },
+  {
+    "id": "T020",
+    "prompt": "Name a way a PE firm boosts returns.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Debt paydown",
+        "EBITDA growth"
+      ],
+      "intern": [
+        "Multiple expansion",
+        "Cost cutting"
+      ],
+      "analyst": [
+        "Revenue growth",
+        "Add-on acquisitions"
+      ],
+      "vp": [
+        "Dividend recap",
+        "Working capital improvement"
+      ],
+      "cornerOffice": [
+        "Sale-leaseback",
+        "Buying at a low multiple",
+        "Tax structuring"
+      ]
+    },
+    "aliases": {
+      "Debt paydown": [
+        "paying down debt",
+        "deleveraging",
+        "debt repayment"
+      ],
+      "EBITDA growth": [
+        "growing EBITDA"
+      ],
+      "Multiple expansion": [
+        "exit at a higher multiple",
+        "higher exit multiple"
+      ],
+      "Cost cutting": [
+        "cost cuts",
+        "cutting costs",
+        "cost reduction"
+      ],
+      "Revenue growth": [
+        "growth rate",
+        "sales growth",
+        "top-line growth"
+      ],
+      "Add-on acquisitions": [
+        "add-ons",
+        "bolt-ons",
+        "bolt-on acquisitions",
+        "buy and build",
+        "roll-up"
+      ],
+      "Dividend recap": [
+        "dividend recapitalization",
+        "div recap"
+      ],
+      "Working capital improvement": [
+        "working capital",
+        "improving working capital"
+      ],
+      "Sale-leaseback": [
+        "sale and leaseback"
+      ],
+      "Buying at a low multiple": [
+        "buy low",
+        "low entry multiple",
+        "buying cheap"
+      ],
+      "Tax structuring": [
+        "tax planning",
+        "tax optimization"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T021",
+    "prompt": "Name a trait of a good LBO candidate.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Stable cash flows"
+      ],
+      "intern": [
+        "Low capex",
+        "Strong management"
+      ],
+      "analyst": [
+        "Low existing debt",
+        "Strong market position"
+      ],
+      "vp": [
+        "Cost-cutting opportunities",
+        "Hard assets to borrow against"
+      ],
+      "cornerOffice": [
+        "Clear exit path",
+        "Sellable non-core assets",
+        "Low working capital needs"
+      ]
+    },
+    "aliases": {
+      "Stable cash flows": [
+        "predictable cash flows",
+        "steady cash flows",
+        "strong cash flow"
+      ],
+      "Low capex": [
+        "low capital expenditures",
+        "low capex requirements"
+      ],
+      "Strong management": [
+        "strong management team",
+        "good management"
+      ],
+      "Low existing debt": [
+        "low debt",
+        "low leverage",
+        "underleveraged"
+      ],
+      "Strong market position": [
+        "market leader",
+        "moat",
+        "competitive advantage"
+      ],
+      "Cost-cutting opportunities": [
+        "cost cutting",
+        "room to cut costs",
+        "operational improvements"
+      ],
+      "Hard assets to borrow against": [
+        "hard assets",
+        "collateral",
+        "assets for collateral"
+      ],
+      "Clear exit path": [
+        "exit path",
+        "clear exit",
+        "exit options"
+      ],
+      "Sellable non-core assets": [
+        "non-core assets",
+        "assets to sell"
+      ],
+      "Low working capital needs": [
+        "low working capital",
+        "low NWC needs"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T022",
+    "prompt": "Name a type of debt.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Term loan",
+        "Bonds"
+      ],
+      "intern": [
+        "Revolver",
+        "Senior notes"
+      ],
+      "analyst": [
+        "High-yield bonds",
+        "Term Loan B",
+        "Mezzanine"
+      ],
+      "vp": [
+        "Convertible notes",
+        "Second lien"
+      ],
+      "cornerOffice": [
+        "Unitranche",
+        "PIK toggle notes",
+        "Asset-based loan"
+      ]
+    },
+    "aliases": {
+      "Term loan": [
+        "TL",
+        "bank debt"
+      ],
+      "Bonds": [
+        "notes",
+        "corporate bonds"
+      ],
+      "Revolver": [
+        "revolving credit facility",
+        "RCF",
+        "revolving credit"
+      ],
+      "Senior notes": [
+        "senior bonds",
+        "senior unsecured notes"
+      ],
+      "High-yield bonds": [
+        "HY bonds",
+        "high yield",
+        "junk bonds",
+        "high-yield debt",
+        "HY"
+      ],
+      "Term Loan B": [
+        "TLB"
+      ],
+      "Mezzanine": [
+        "mezz",
+        "mezzanine debt"
+      ],
+      "Convertible notes": [
+        "convertible bonds",
+        "convertibles",
+        "converts"
+      ],
+      "Second lien": [
+        "second lien debt",
+        "2nd lien"
+      ],
+      "Unitranche": [
+        "unitranche debt",
+        "unitranche loan"
+      ],
+      "PIK toggle notes": [
+        "PIK toggle"
+      ],
+      "Asset-based loan": [
+        "ABL",
+        "asset based lending"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T023",
+    "prompt": "Name a reason a company makes an acquisition.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Growth",
+        "Synergies"
+      ],
+      "intern": [
+        "Gain market share",
+        "Enter a new market"
+      ],
+      "analyst": [
+        "Buy technology or talent",
+        "Remove a competitor"
+      ],
+      "vp": [
+        "Vertical integration",
+        "Diversification"
+      ],
+      "cornerOffice": [
+        "Use NOLs",
+        "Deploy excess cash",
+        "Target is undervalued"
+      ]
+    },
+    "aliases": {
+      "Growth": [
+        "growth rate",
+        "revenue growth",
+        "growth prospects"
+      ],
+      "Synergies": [
+        "synergy"
+      ],
+      "Gain market share": [
+        "market share"
+      ],
+      "Enter a new market": [
+        "new markets",
+        "market entry",
+        "geographic expansion"
+      ],
+      "Buy technology or talent": [
+        "technology",
+        "talent",
+        "acquihire",
+        "buy technology"
+      ],
+      "Remove a competitor": [
+        "eliminate a competitor",
+        "eliminate competition",
+        "kill a competitor"
+      ],
+      "Vertical integration": [
+        "integrate vertically"
+      ],
+      "Use NOLs": [
+        "NOLs",
+        "NOL",
+        "net operating losses",
+        "tax benefits"
+      ],
+      "Deploy excess cash": [
+        "excess cash",
+        "use excess cash",
+        "use cash"
+      ],
+      "Target is undervalued": [
+        "undervalued",
+        "undervalued target",
+        "buy cheap"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T024",
+    "prompt": "Name a type of synergy.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Cost synergies",
+        "Revenue synergies"
+      ],
+      "intern": [
+        "Cross-selling",
+        "Cutting overlapping headcount"
+      ],
+      "analyst": [
+        "Purchasing scale",
+        "Closing duplicate facilities"
+      ],
+      "vp": [
+        "Lower cost of capital",
+        "Tax synergies"
+      ],
+      "cornerOffice": [
+        "Shared distribution channels",
+        "Combined R&D"
+      ]
+    },
+    "aliases": {
+      "Cost synergies": [
+        "cost savings"
+      ],
+      "Revenue synergies": [
+        "revenue enhancements"
+      ],
+      "Cross-selling": [
+        "cross sell",
+        "cross-selling products"
+      ],
+      "Cutting overlapping headcount": [
+        "layoffs",
+        "headcount reduction",
+        "job cuts",
+        "redundant employees"
+      ],
+      "Purchasing scale": [
+        "purchasing power",
+        "procurement savings",
+        "bulk purchasing",
+        "economies of scale"
+      ],
+      "Closing duplicate facilities": [
+        "facility consolidation",
+        "closing facilities",
+        "closing offices"
+      ],
+      "Lower cost of capital": [
+        "cheaper financing",
+        "lower WACC"
+      ],
+      "Tax synergies": [
+        "tax savings",
+        "tax benefits"
+      ],
+      "Shared distribution channels": [
+        "distribution",
+        "distribution synergies",
+        "shared distribution"
+      ],
+      "Combined R&D": [
+        "R&D synergies",
+        "R&D savings"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T025",
+    "prompt": "Name a way to pay for an acquisition.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Cash",
+        "Stock"
+      ],
+      "intern": [
+        "Debt"
+      ],
+      "analyst": [
+        "Mix of cash and stock"
+      ],
+      "vp": [
+        "Earnout",
+        "Seller note"
+      ],
+      "cornerOffice": [
+        "Contingent value rights",
+        "Assuming the target's liabilities"
+      ]
+    },
+    "aliases": {
+      "Cash": [
+        "cash and cash equivalents",
+        "cash and equivalents"
+      ],
+      "Stock": [
+        "shares",
+        "equity",
+        "stock consideration",
+        "all-stock"
+      ],
+      "Debt": [
+        "total debt",
+        "net debt"
+      ],
+      "Mix of cash and stock": [
+        "cash and stock",
+        "mixed consideration",
+        "cash and stock mix"
+      ],
+      "Earnout": [
+        "earn-out"
+      ],
+      "Seller note": [
+        "seller financing",
+        "vendor note",
+        "vendor financing"
+      ],
+      "Contingent value rights": [
+        "CVR",
+        "CVRs"
+      ],
+      "Assuming the target's liabilities": [
+        "assuming liabilities",
+        "assume debt",
+        "assuming debt"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T026",
+    "prompt": "Name a document or step in a sell-side process.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Teaser",
+        "CIM"
+      ],
+      "intern": [
+        "NDA",
+        "Buyer list"
+      ],
+      "analyst": [
+        "IOI",
+        "Management presentation",
+        "Data room"
+      ],
+      "vp": [
+        "LOI",
+        "Fairness opinion",
+        "Purchase agreement"
+      ],
+      "cornerOffice": [
+        "Quality of earnings report",
+        "Process letter",
+        "Disclosure schedules",
+        "HSR filing"
+      ]
+    },
+    "aliases": {
+      "Teaser": [
+        "teaser letter",
+        "blind teaser"
+      ],
+      "CIM": [
+        "confidential information memorandum",
+        "information memorandum",
+        "offering memorandum",
+        "CIP"
+      ],
+      "NDA": [
+        "non-disclosure agreement",
+        "confidentiality agreement",
+        "CA"
+      ],
+      "Buyer list": [
+        "list of buyers"
+      ],
+      "IOI": [
+        "indication of interest",
+        "indications of interest",
+        "first round bids"
+      ],
+      "Management presentation": [
+        "management meetings"
+      ],
+      "Data room": [
+        "VDR",
+        "virtual data room"
+      ],
+      "LOI": [
+        "letter of intent",
+        "final bids",
+        "second round bids"
+      ],
+      "Purchase agreement": [
+        "SPA",
+        "APA",
+        "merger agreement",
+        "definitive agreement",
+        "stock purchase agreement"
+      ],
+      "Quality of earnings report": [
+        "QoE",
+        "quality of earnings",
+        "QofE"
+      ],
+      "Process letter": [
+        "bid procedures letter",
+        "bid letter"
+      ],
+      "HSR filing": [
+        "HSR",
+        "Hart-Scott-Rodino",
+        "antitrust filing"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T027",
+    "prompt": "Name a reason an acquirer's stock falls after announcing a deal.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Overpaid",
+        "EPS dilution"
+      ],
+      "intern": [
+        "Too much debt",
+        "Synergies doubted"
+      ],
+      "analyst": [
+        "Integration risk",
+        "Bad strategic fit"
+      ],
+      "vp": [
+        "Signals weak organic growth",
+        "Credit downgrade risk"
+      ],
+      "cornerOffice": [
+        "Merger arb shorting",
+        "Future goodwill impairment risk"
+      ]
+    },
+    "aliases": {
+      "Overpaid": [
+        "overpaying",
+        "paid too much",
+        "too high a premium"
+      ],
+      "EPS dilution": [
+        "dilutive",
+        "dilution",
+        "deal is dilutive"
+      ],
+      "Too much debt": [
+        "too much leverage",
+        "overleveraged",
+        "added debt"
+      ],
+      "Synergies doubted": [
+        "unrealistic synergies",
+        "synergies won't happen"
+      ],
+      "Bad strategic fit": [
+        "bad fit",
+        "poor strategic fit",
+        "no strategic fit"
+      ],
+      "Signals weak organic growth": [
+        "weak organic growth",
+        "can't grow organically"
+      ],
+      "Credit downgrade risk": [
+        "credit downgrade",
+        "rating downgrade"
+      ],
+      "Merger arb shorting": [
+        "merger arbitrage",
+        "merger arb",
+        "arb shorting",
+        "merger arbitrage selling",
+        "arbs shorting the acquirer"
+      ],
+      "Future goodwill impairment risk": [
+        "goodwill impairment",
+        "future impairment"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T028",
+    "prompt": "Name a way a company raises capital.",
+    "topic": "Capital markets",
+    "tiers": {
+      "mailroom": [
+        "IPO",
+        "Issue bonds"
+      ],
+      "intern": [
+        "Follow-on offering",
+        "Bank loan"
+      ],
+      "analyst": [
+        "Convertible bonds",
+        "Private placement"
+      ],
+      "vp": [
+        "At-the-market offering",
+        "SPAC merger"
+      ],
+      "cornerOffice": [
+        "PIPE",
+        "Rights offering",
+        "Sale-leaseback"
+      ]
+    },
+    "aliases": {
+      "IPO": [
+        "initial public offering",
+        "going public"
+      ],
+      "Issue bonds": [
+        "bonds",
+        "bond issuance",
+        "issuing bonds",
+        "debt offering"
+      ],
+      "Follow-on offering": [
+        "follow-on",
+        "FPO",
+        "secondary offering",
+        "follow on equity offering"
+      ],
+      "Bank loan": [
+        "loan",
+        "term loan",
+        "bank debt"
+      ],
+      "Convertible bonds": [
+        "convertibles",
+        "converts",
+        "convertible notes",
+        "convertible debt"
+      ],
+      "Private placement": [
+        "144A"
+      ],
+      "At-the-market offering": [
+        "ATM",
+        "at the market",
+        "ATM offering"
+      ],
+      "SPAC merger": [
+        "SPAC",
+        "de-SPAC"
+      ],
+      "PIPE": [
+        "private investment in public equity"
+      ],
+      "Rights offering": [
+        "rights issue"
+      ],
+      "Sale-leaseback": [
+        "sale and leaseback"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T029",
+    "prompt": "Name a way a company returns cash to shareholders.",
+    "topic": "Capital markets",
+    "tiers": {
+      "mailroom": [
+        "Dividends",
+        "Share buybacks"
+      ],
+      "intern": [
+        "Special dividend"
+      ],
+      "analyst": [
+        "Tender offer"
+      ],
+      "vp": [
+        "Accelerated share repurchase"
+      ],
+      "cornerOffice": [
+        "Dutch auction tender",
+        "Return of capital distribution"
+      ]
+    },
+    "aliases": {
+      "Dividends": [
+        "regular dividend"
+      ],
+      "Share buybacks": [
+        "buybacks",
+        "stock buybacks",
+        "share repurchases",
+        "stock repurchases",
+        "repurchases"
+      ],
+      "Special dividend": [
+        "one-time dividend"
+      ],
+      "Tender offer": [
+        "self-tender",
+        "tender"
+      ],
+      "Accelerated share repurchase": [
+        "ASR"
+      ],
+      "Dutch auction tender": [
+        "Dutch auction",
+        "modified Dutch auction"
+      ],
+      "Return of capital distribution": [
+        "return of capital"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "id": "T030",
+    "prompt": "Name an elite boutique investment bank.",
+    "topic": "Banks",
+    "tiers": {
+      "mailroom": [
+        "Evercore",
+        "Lazard"
+      ],
+      "intern": [
+        "Centerview",
+        "PJT Partners"
+      ],
+      "analyst": [
+        "Moelis",
+        "Perella Weinberg"
+      ],
+      "vp": [
+        "Guggenheim",
+        "Qatalyst"
+      ],
+      "cornerOffice": [
+        "LionTree",
+        "Ducera"
+      ]
+    },
+    "aliases": {
+      "Evercore": [
+        "EVR"
+      ],
+      "Lazard": [
+        "Lazard Freres"
+      ],
+      "Centerview": [
+        "Centerview Partners",
+        "CVP"
+      ],
+      "PJT Partners": [
+        "PJT"
+      ],
+      "Moelis": [
+        "Moelis & Company",
+        "Moelis and Co"
+      ],
+      "Perella Weinberg": [
+        "PWP",
+        "Perella",
+        "Perella Weinberg Partners"
+      ],
+      "Guggenheim": [
+        "Guggenheim Securities",
+        "Guggenheim Partners"
+      ],
+      "Qatalyst": [
+        "Qatalyst Partners"
+      ],
+      "Ducera": [
+        "Ducera Partners"
+      ]
+    },
+    "status": "draft",
+    "notes": "Lists differ by source. Check against a current WSO or Mergers & Inquisitions list before launch."
+  },
+  {
+    "id": "T031",
+    "prompt": "Name something that never appears on the Income Statement.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "CapEx",
+        "Dividends"
+      ],
+      "intern": [
+        "Repaying debt principal",
+        "Share buybacks"
+      ],
+      "analyst": [
+        "Issuing stock",
+        "Buying investments"
+      ],
+      "vp": [
+        "Change in accounts receivable or payable",
+        "Proceeds from selling PP&E"
+      ],
+      "cornerOffice": [
+        "Issuing preferred stock",
+        "Raising debt"
+      ]
+    },
+    "aliases": {
+      "CapEx": [
+        "capital expenditures",
+        "capital expenditure"
+      ],
+      "Dividends": [
+        "regular dividend"
+      ],
+      "Repaying debt principal": [
+        "repaying debt",
+        "debt principal",
+        "principal repayment",
+        "paying back debt"
+      ],
+      "Share buybacks": [
+        "buybacks",
+        "stock buybacks",
+        "share repurchases",
+        "stock repurchases",
+        "repurchases"
+      ],
+      "Issuing stock": [
+        "stock issuance",
+        "equity issuance",
+        "issuing equity",
+        "issue stock"
+      ],
+      "Buying investments": [
+        "purchase of investments",
+        "buying securities"
+      ],
+      "Change in accounts receivable or payable": [
+        "change in AR",
+        "change in AP",
+        "change in working capital",
+        "working capital changes"
+      ],
+      "Proceeds from selling PP&E": [
+        "sale of PP&E",
+        "asset sale proceeds"
+      ],
+      "Issuing preferred stock": [
+        "preferred stock issuance",
+        "issuing preferred"
+      ],
+      "Raising debt": [
+        "issuing debt",
+        "borrowing",
+        "debt issuance"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.26 (\"Never Appears\" list)."
+  },
+  {
+    "id": "T032",
+    "prompt": "Name a reason Net Income differs from cash flow.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Depreciation",
+        "Accounts receivable"
+      ],
+      "intern": [
+        "CapEx",
+        "Inventory purchases"
+      ],
+      "analyst": [
+        "Deferred revenue",
+        "Prepaid expenses",
+        "Accounts payable"
+      ],
+      "vp": [
+        "Stock-based compensation",
+        "Deferred taxes"
+      ],
+      "cornerOffice": [
+        "Gains or losses on asset sales",
+        "Debt principal repayment"
+      ]
+    },
+    "aliases": {
+      "Depreciation": [
+        "D&A",
+        "depreciation and amortization",
+        "depreciation expense"
+      ],
+      "Accounts receivable": [
+        "AR",
+        "A/R",
+        "receivables"
+      ],
+      "CapEx": [
+        "capital expenditures",
+        "capital expenditure"
+      ],
+      "Inventory purchases": [
+        "buying inventory",
+        "inventory"
+      ],
+      "Deferred revenue": [
+        "unearned revenue",
+        "DR"
+      ],
+      "Prepaid expenses": [
+        "prepaids",
+        "prepaid"
+      ],
+      "Accounts payable": [
+        "AP",
+        "A/P",
+        "payables"
+      ],
+      "Stock-based compensation": [
+        "SBC",
+        "stock comp",
+        "share-based compensation",
+        "stock based comp"
+      ],
+      "Deferred taxes": [
+        "deferred tax",
+        "deferred tax expense",
+        "deferred income taxes"
+      ],
+      "Gains or losses on asset sales": [
+        "gain on sale",
+        "loss on sale",
+        "gains on sale"
+      ],
+      "Debt principal repayment": [
+        "debt repayment",
+        "repaying debt",
+        "principal payments"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.2 to 20."
+  },
+  {
+    "id": "T033",
+    "prompt": "Name a long-term liability.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Long-term debt"
+      ],
+      "intern": [
+        "Deferred tax liability"
+      ],
+      "analyst": [
+        "Lease liabilities",
+        "Pension obligations"
+      ],
+      "vp": [
+        "Long-term deferred revenue"
+      ],
+      "cornerOffice": [
+        "Asset retirement obligations",
+        "Uncertain tax positions"
+      ]
+    },
+    "aliases": {
+      "Long-term debt": [
+        "LTD",
+        "LT debt"
+      ],
+      "Deferred tax liability": [
+        "DTL",
+        "DTLs",
+        "deferred tax liabilities"
+      ],
+      "Lease liabilities": [
+        "lease liability",
+        "operating lease liabilities"
+      ],
+      "Pension obligations": [
+        "pension",
+        "pensions",
+        "pension liability"
+      ],
+      "Long-term deferred revenue": [
+        "LT deferred revenue"
+      ],
+      "Asset retirement obligations": [
+        "ARO",
+        "AROs"
+      ],
+      "Uncertain tax positions": [
+        "UTP",
+        "FIN 48"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.31."
+  },
+  {
+    "id": "T034",
+    "prompt": "Name a long-term asset.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "PP&E"
+      ],
+      "intern": [
+        "Goodwill",
+        "Intangible assets"
+      ],
+      "analyst": [
+        "Long-term investments"
+      ],
+      "vp": [
+        "Right-of-use assets",
+        "Deferred tax assets"
+      ],
+      "cornerOffice": [
+        "Equity-method investments",
+        "Capitalized software"
+      ]
+    },
+    "aliases": {
+      "PP&E": [
+        "property plant and equipment",
+        "fixed assets",
+        "PPE"
+      ],
+      "Goodwill": [
+        "GW"
+      ],
+      "Intangible assets": [
+        "intangibles"
+      ],
+      "Long-term investments": [
+        "LT investments"
+      ],
+      "Right-of-use assets": [
+        "ROU assets",
+        "ROU"
+      ],
+      "Deferred tax assets": [
+        "DTA",
+        "DTAs"
+      ],
+      "Equity-method investments": [
+        "equity investments",
+        "equity interests"
+      ],
+      "Capitalized software": [
+        "capitalized software development costs",
+        "capitalized software costs"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.30."
+  },
+  {
+    "id": "T035",
+    "prompt": "Name a profitability metric.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Net income",
+        "Gross margin"
+      ],
+      "intern": [
+        "EBITDA margin",
+        "Operating margin"
+      ],
+      "analyst": [
+        "EBIT",
+        "Net margin"
+      ],
+      "vp": [
+        "NOPAT",
+        "ROIC"
+      ],
+      "cornerOffice": [
+        "Return on assets",
+        "Return on equity"
+      ]
+    },
+    "aliases": {
+      "Net income": [
+        "NI",
+        "earnings",
+        "profit",
+        "net profit"
+      ],
+      "Gross margin": [
+        "gross profit margin"
+      ],
+      "Operating margin": [
+        "EBIT margin"
+      ],
+      "EBIT": [
+        "operating income",
+        "operating profit"
+      ],
+      "Net margin": [
+        "net profit margin",
+        "profit margin"
+      ],
+      "NOPAT": [
+        "net operating profit after tax"
+      ],
+      "ROIC": [
+        "return on invested capital"
+      ],
+      "Return on assets": [
+        "ROA"
+      ],
+      "Return on equity": [
+        "ROE"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.60 to 61; Study Pathway Day 6 (margins)."
+  },
+  {
+    "id": "T036",
+    "prompt": "Name a financial ratio.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Current ratio",
+        "Debt/EBITDA"
+      ],
+      "intern": [
+        "Return on equity",
+        "Return on assets"
+      ],
+      "analyst": [
+        "Interest coverage",
+        "Quick ratio"
+      ],
+      "vp": [
+        "Asset turnover",
+        "Inventory turnover"
+      ],
+      "cornerOffice": [
+        "Days payables outstanding",
+        "Cash conversion cycle",
+        "Dividend payout ratio"
+      ]
+    },
+    "aliases": {
+      "Debt/EBITDA": [
+        "leverage ratio",
+        "debt to EBITDA",
+        "leverage"
+      ],
+      "Return on equity": [
+        "ROE"
+      ],
+      "Return on assets": [
+        "ROA"
+      ],
+      "Interest coverage": [
+        "interest coverage ratio",
+        "EBITDA/interest",
+        "EBIT/interest",
+        "times interest earned",
+        "TIE"
+      ],
+      "Quick ratio": [
+        "acid test",
+        "acid-test ratio"
+      ],
+      "Days payables outstanding": [
+        "DPO"
+      ],
+      "Cash conversion cycle": [
+        "CCC"
+      ],
+      "Dividend payout ratio": [
+        "payout ratio"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.60 to 62; Study Pathway Day 14 to 15."
+  },
+  {
+    "id": "T037",
+    "prompt": "Name a way a company can artificially boost EPS.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Share buybacks"
+      ],
+      "intern": [
+        "Borrow money to buy back stock",
+        "Cut R&D or marketing"
+      ],
+      "analyst": [
+        "Lengthen asset useful lives",
+        "Delay expenses"
+      ],
+      "vp": [
+        "Recognize revenue early",
+        "Release reserves"
+      ],
+      "cornerOffice": [
+        "Capitalize costs instead of expensing",
+        "Switch inventory method"
+      ]
+    },
+    "aliases": {
+      "Share buybacks": [
+        "buybacks",
+        "stock buybacks",
+        "share repurchases",
+        "stock repurchases",
+        "repurchases"
+      ],
+      "Borrow money to buy back stock": [
+        "debt-funded buyback",
+        "leveraged buyback",
+        "borrow to buy back stock"
+      ],
+      "Cut R&D or marketing": [
+        "cut R&D",
+        "cut marketing",
+        "cutting R&D"
+      ],
+      "Lengthen asset useful lives": [
+        "extend useful lives",
+        "longer useful lives",
+        "change depreciation"
+      ],
+      "Delay expenses": [
+        "defer expenses",
+        "delaying expenses"
+      ],
+      "Recognize revenue early": [
+        "early revenue recognition",
+        "pull forward revenue",
+        "channel stuffing"
+      ],
+      "Release reserves": [
+        "reserve release",
+        "cookie jar reserves"
+      ],
+      "Capitalize costs instead of expensing": [
+        "capitalize costs",
+        "capitalizing expenses",
+        "capitalizing costs"
+      ],
+      "Switch inventory method": [
+        "change inventory method",
+        "LIFO to FIFO",
+        "FIFO"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.90 to 91 (debt-funded buyback question)."
+  },
+  {
+    "id": "T038",
+    "prompt": "Name a reason a profitable company could go bankrupt.",
+    "topic": "Accounting",
+    "tiers": {
+      "mailroom": [
+        "Runs out of cash"
+      ],
+      "intern": [
+        "Too much debt",
+        "Big debt maturity it can't pay"
+      ],
+      "analyst": [
+        "Heavy CapEx",
+        "Working capital growth eating cash"
+      ],
+      "vp": [
+        "Customers pay slowly",
+        "Can't refinance"
+      ],
+      "cornerOffice": [
+        "Covenant breach",
+        "Large one-time charges"
+      ]
+    },
+    "aliases": {
+      "Runs out of cash": [
+        "no cash",
+        "liquidity crisis",
+        "cash crunch",
+        "out of cash"
+      ],
+      "Too much debt": [
+        "too much leverage",
+        "overleveraged",
+        "added debt"
+      ],
+      "Big debt maturity it can't pay": [
+        "debt maturity",
+        "maturity wall",
+        "can't repay debt"
+      ],
+      "Heavy CapEx": [
+        "high capex",
+        "heavy capex spending"
+      ],
+      "Working capital growth eating cash": [
+        "working capital",
+        "working capital needs",
+        "growing too fast"
+      ],
+      "Customers pay slowly": [
+        "slow collections",
+        "high AR",
+        "customers don't pay"
+      ],
+      "Can't refinance": [
+        "refinancing risk",
+        "unable to refinance"
+      ],
+      "Covenant breach": [
+        "covenant violation",
+        "breaking covenants",
+        "tripping covenants"
+      ],
+      "Large one-time charges": [
+        "one-time charges",
+        "big one-time expense",
+        "lawsuit"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: BIWS Accounting p.97 (EBITDA vs. bankruptcy question)."
+  },
+  {
+    "id": "T039",
+    "prompt": "Name a valuation method besides DCF, trading comps and precedent transactions.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "LBO analysis"
+      ],
+      "intern": [
+        "Sum-of-the-parts",
+        "Liquidation value"
+      ],
+      "analyst": [
+        "Replacement value",
+        "Dividend discount model"
+      ],
+      "vp": [
+        "M&A premiums analysis"
+      ],
+      "cornerOffice": [
+        "Future share price analysis",
+        "52-week trading range"
+      ]
+    },
+    "aliases": {
+      "LBO analysis": [
+        "LBO",
+        "leveraged buyout",
+        "leveraged buyout analysis"
+      ],
+      "Sum-of-the-parts": [
+        "SOTP"
+      ],
+      "Liquidation value": [
+        "liquidation analysis",
+        "liquidation"
+      ],
+      "Replacement value": [
+        "replacement cost"
+      ],
+      "Dividend discount model": [
+        "DDM"
+      ],
+      "M&A premiums analysis": [
+        "premiums analysis",
+        "premiums paid analysis",
+        "takeover premiums"
+      ],
+      "Future share price analysis": [
+        "future share price"
+      ],
+      "52-week trading range": [
+        "52-week range",
+        "52 week high low",
+        "52-week high/low"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.102 to 103."
+  },
+  {
+    "id": "T040",
+    "prompt": "Name an industry-specific multiple.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "EV/EBITDAR"
+      ],
+      "intern": [
+        "Price/FFO",
+        "Price/Book"
+      ],
+      "analyst": [
+        "Price/AFFO",
+        "Price/NAV"
+      ],
+      "vp": [
+        "EV/Subscribers",
+        "EV/Reserves"
+      ],
+      "cornerOffice": [
+        "EV/Unique visitors",
+        "Price/MCFE"
+      ]
+    },
+    "aliases": {
+      "EV/EBITDAR": [
+        "EBITDAR multiple"
+      ],
+      "Price/FFO": [
+        "P/FFO"
+      ],
+      "Price/Book": [
+        "P/B",
+        "P/BV",
+        "price to book"
+      ],
+      "Price/AFFO": [
+        "P/AFFO"
+      ],
+      "Price/NAV": [
+        "P/NAV"
+      ],
+      "EV/Subscribers": [
+        "EV per subscriber"
+      ],
+      "EV/Reserves": [
+        "EV/proved reserves"
+      ],
+      "EV/Unique visitors": [
+        "EV/UV",
+        "EV/users"
+      ],
+      "Price/MCFE": [
+        "P/MCFE"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.104."
+  },
+  {
+    "id": "T041",
+    "prompt": "Name a type of company you wouldn't value with a DCF.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Early-stage startup"
+      ],
+      "intern": [
+        "Bank",
+        "Pre-revenue biotech"
+      ],
+      "analyst": [
+        "Insurance company",
+        "Company with unpredictable cash flows"
+      ],
+      "vp": [
+        "Distressed company near bankruptcy"
+      ],
+      "cornerOffice": [
+        "Pre-production mining company"
+      ]
+    },
+    "aliases": {
+      "Early-stage startup": [
+        "startup",
+        "startups",
+        "early stage company"
+      ],
+      "Bank": [
+        "commercial bank",
+        "financial institution",
+        "FIG"
+      ],
+      "Pre-revenue biotech": [
+        "biotech",
+        "early-stage biotech"
+      ],
+      "Insurance company": [
+        "insurer",
+        "insurance"
+      ],
+      "Company with unpredictable cash flows": [
+        "unpredictable cash flows",
+        "volatile cash flows"
+      ],
+      "Distressed company near bankruptcy": [
+        "distressed company",
+        "bankrupt company",
+        "distressed"
+      ],
+      "Pre-production mining company": [
+        "mining company",
+        "junior miner",
+        "pre-production miner"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.102."
+  },
+  {
+    "id": "T042",
+    "prompt": "Name something that adds to a company's diluted share count.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Stock options"
+      ],
+      "intern": [
+        "Restricted stock units"
+      ],
+      "analyst": [
+        "Convertible bonds",
+        "Warrants"
+      ],
+      "vp": [
+        "Convertible preferred stock"
+      ],
+      "cornerOffice": [
+        "Performance shares",
+        "Employee stock purchase plan"
+      ]
+    },
+    "aliases": {
+      "Stock options": [
+        "options",
+        "employee options"
+      ],
+      "Restricted stock units": [
+        "RSU",
+        "RSUs",
+        "restricted stock"
+      ],
+      "Convertible bonds": [
+        "convertibles",
+        "converts",
+        "convertible notes",
+        "convertible debt"
+      ],
+      "Convertible preferred stock": [
+        "convertible preferred",
+        "convertible preferreds"
+      ],
+      "Performance shares": [
+        "PSU",
+        "PSUs",
+        "performance stock units"
+      ],
+      "Employee stock purchase plan": [
+        "ESPP"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.96 to 98; Study Pathway Day 17."
+  },
+  {
+    "id": "T043",
+    "prompt": "Name a flaw of trading comps.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "No company is truly comparable"
+      ],
+      "intern": [
+        "Market can be irrational"
+      ],
+      "analyst": [
+        "Thinly traded stocks are mispriced"
+      ],
+      "vp": [
+        "Different fiscal years or accounting"
+      ],
+      "cornerOffice": [
+        "Ignores control premium"
+      ]
+    },
+    "aliases": {
+      "No company is truly comparable": [
+        "no true comparables",
+        "companies aren't comparable",
+        "hard to find comparables",
+        "not comparable"
+      ],
+      "Market can be irrational": [
+        "irrational market",
+        "market mispricing",
+        "market sentiment"
+      ],
+      "Thinly traded stocks are mispriced": [
+        "thinly traded",
+        "illiquid comps",
+        "low liquidity"
+      ],
+      "Different fiscal years or accounting": [
+        "different fiscal years",
+        "accounting differences",
+        "different accounting"
+      ],
+      "Ignores control premium": [
+        "no control premium",
+        "no premium"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.108 to 109."
+  },
+  {
+    "id": "T044",
+    "prompt": "Name a flaw of precedent transactions.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Deals are old"
+      ],
+      "intern": [
+        "Market conditions were different",
+        "Few truly similar deals"
+      ],
+      "analyst": [
+        "Limited data disclosed"
+      ],
+      "vp": [
+        "Deal-specific synergies inflate prices"
+      ],
+      "cornerOffice": [
+        "Different deal structures (earnouts, stock vs. cash)"
+      ]
+    },
+    "aliases": {
+      "Deals are old": [
+        "outdated deals",
+        "old deals",
+        "stale data"
+      ],
+      "Market conditions were different": [
+        "different market conditions",
+        "different market environment"
+      ],
+      "Few truly similar deals": [
+        "not enough comparable deals",
+        "few comparable deals",
+        "no comparable deals"
+      ],
+      "Limited data disclosed": [
+        "limited data",
+        "limited disclosure",
+        "private deals"
+      ],
+      "Deal-specific synergies inflate prices": [
+        "synergies inflate prices",
+        "synergies"
+      ],
+      "Different deal structures (earnouts, stock vs. cash)": [
+        "different deal structures",
+        "deal structure",
+        "earnouts"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.110."
+  },
+  {
+    "id": "T045",
+    "prompt": "Name something that raises a company's WACC.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "Higher interest rates"
+      ],
+      "intern": [
+        "Higher beta",
+        "Higher cost of debt"
+      ],
+      "analyst": [
+        "Lower tax rate"
+      ],
+      "vp": [
+        "Too much leverage"
+      ],
+      "cornerOffice": [
+        "Smaller company size",
+        "Country risk"
+      ]
+    },
+    "aliases": {
+      "Higher interest rates": [
+        "higher rates",
+        "rising rates",
+        "interest rates"
+      ],
+      "Higher beta": [
+        "beta",
+        "high beta",
+        "increase in beta"
+      ],
+      "Higher cost of debt": [
+        "cost of debt"
+      ],
+      "Lower tax rate": [
+        "lower taxes",
+        "smaller tax shield"
+      ],
+      "Too much leverage": [
+        "too much debt",
+        "high leverage"
+      ],
+      "Smaller company size": [
+        "smaller company",
+        "small cap",
+        "size"
+      ]
+    },
+    "status": "draft",
+    "notes": "Lower tax rate shrinks the debt tax shield. Source: 400 Questions p.124."
+  },
+  {
+    "id": "T046",
+    "prompt": "Name a way to estimate cost of equity.",
+    "topic": "Valuation",
+    "tiers": {
+      "mailroom": [
+        "CAPM"
+      ],
+      "intern": [
+        "Dividend discount model"
+      ],
+      "analyst": [
+        "Build-up method"
+      ],
+      "vp": [
+        "Fama-French model"
+      ],
+      "cornerOffice": [
+        "Arbitrage pricing theory"
+      ]
+    },
+    "aliases": {
+      "CAPM": [
+        "capital asset pricing model"
+      ],
+      "Dividend discount model": [
+        "DDM"
+      ],
+      "Build-up method": [
+        "build up",
+        "build-up approach"
+      ],
+      "Fama-French model": [
+        "Fama-French",
+        "Fama French three factor model",
+        "3 factor model"
+      ],
+      "Arbitrage pricing theory": [
+        "APT",
+        "arbitrage pricing model"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.124 (cost of equity without CAPM)."
+  },
+  {
+    "id": "T047",
+    "prompt": "Name a reason an acquisition could be dilutive.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Paid too high a price"
+      ],
+      "intern": [
+        "Issued too many new shares",
+        "Interest on new debt"
+      ],
+      "analyst": [
+        "Foregone interest on cash used"
+      ],
+      "vp": [
+        "Amortization of new intangibles",
+        "D&A from asset write-ups"
+      ],
+      "cornerOffice": [
+        "Transaction and integration costs"
+      ]
+    },
+    "aliases": {
+      "Paid too high a price": [
+        "overpaid",
+        "paid too much",
+        "high purchase price"
+      ],
+      "Issued too many new shares": [
+        "issued too many shares",
+        "too many new shares",
+        "share issuance"
+      ],
+      "Interest on new debt": [
+        "new interest expense",
+        "interest expense",
+        "new debt"
+      ],
+      "Foregone interest on cash used": [
+        "foregone interest on cash",
+        "lost interest on cash",
+        "forgone interest",
+        "foregone interest"
+      ],
+      "Amortization of new intangibles": [
+        "new intangible amortization",
+        "intangible amortization",
+        "amortization"
+      ],
+      "D&A from asset write-ups": [
+        "asset write-ups",
+        "write-up depreciation",
+        "PP&E write-up"
+      ],
+      "Transaction and integration costs": [
+        "transaction costs",
+        "integration costs",
+        "deal fees"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.132; Study Pathway Day 26 to 27."
+  },
+  {
+    "id": "T048",
+    "prompt": "Name a type of deal or deal structure.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Horizontal merger",
+        "Vertical merger"
+      ],
+      "intern": [
+        "Conglomerate merger",
+        "Stock purchase"
+      ],
+      "analyst": [
+        "Asset purchase",
+        "Merger of equals"
+      ],
+      "vp": [
+        "Tender offer",
+        "Carve-out"
+      ],
+      "cornerOffice": [
+        "338(h)(10) election",
+        "Reverse triangular merger"
+      ]
+    },
+    "aliases": {
+      "Horizontal merger": [
+        "horizontal"
+      ],
+      "Vertical merger": [
+        "vertical"
+      ],
+      "Conglomerate merger": [
+        "conglomerate"
+      ],
+      "Stock purchase": [
+        "stock deal",
+        "stock acquisition"
+      ],
+      "Asset purchase": [
+        "asset deal",
+        "asset acquisition"
+      ],
+      "Merger of equals": [
+        "MOE"
+      ],
+      "Tender offer": [
+        "self-tender",
+        "tender"
+      ],
+      "Carve-out": [
+        "carveout"
+      ],
+      "338(h)(10) election": [
+        "338(h)(10)",
+        "338h10",
+        "338"
+      ],
+      "Reverse triangular merger": [
+        "reverse triangular",
+        "RTM"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: Study Pathway Day 24; 400 Questions p.147."
+  },
+  {
+    "id": "T049",
+    "prompt": "Name a takeover defense.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Poison pill"
+      ],
+      "intern": [
+        "Staggered board"
+      ],
+      "analyst": [
+        "White knight"
+      ],
+      "vp": [
+        "Golden parachute",
+        "Dual-class shares"
+      ],
+      "cornerOffice": [
+        "Pac-Man defense",
+        "Crown jewel defense"
+      ]
+    },
+    "aliases": {
+      "Poison pill": [
+        "shareholder rights plan",
+        "rights plan"
+      ],
+      "Staggered board": [
+        "classified board"
+      ],
+      "White knight": [
+        "white squire"
+      ],
+      "Dual-class shares": [
+        "dual-class stock",
+        "dual class"
+      ],
+      "Pac-Man defense": [
+        "Pac-Man",
+        "pacman"
+      ],
+      "Crown jewel defense": [
+        "crown jewel",
+        "selling the crown jewels"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: Study Pathway Day 24."
+  },
+  {
+    "id": "T050",
+    "prompt": "Name a way a company separates a division.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Divestiture (sell it)"
+      ],
+      "intern": [
+        "Spin-off"
+      ],
+      "analyst": [
+        "Carve-out IPO"
+      ],
+      "vp": [
+        "Split-off",
+        "Sale to a PE firm"
+      ],
+      "cornerOffice": [
+        "Reverse Morris Trust",
+        "Tracking stock"
+      ]
+    },
+    "aliases": {
+      "Divestiture (sell it)": [
+        "divestiture",
+        "sell it",
+        "sale",
+        "divest"
+      ],
+      "Spin-off": [
+        "spinoff",
+        "spin"
+      ],
+      "Carve-out IPO": [
+        "carve-out",
+        "equity carve-out",
+        "carveout"
+      ],
+      "Split-off": [
+        "splitoff"
+      ],
+      "Sale to a PE firm": [
+        "sell to PE",
+        "sell to private equity",
+        "sale to a sponsor"
+      ],
+      "Reverse Morris Trust": [
+        "RMT"
+      ],
+      "Tracking stock": [
+        "tracking shares"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: Study Pathway Day 24."
+  },
+  {
+    "id": "T051",
+    "prompt": "Name a term in a merger agreement.",
+    "topic": "M&A",
+    "tiers": {
+      "mailroom": [
+        "Purchase price"
+      ],
+      "intern": [
+        "Breakup fee",
+        "MAC clause"
+      ],
+      "analyst": [
+        "Reps and warranties",
+        "Closing conditions"
+      ],
+      "vp": [
+        "No-shop clause",
+        "Working capital peg"
+      ],
+      "cornerOffice": [
+        "Go-shop clause",
+        "Reverse termination fee",
+        "Indemnification cap"
+      ]
+    },
+    "aliases": {
+      "Purchase price": [
+        "price",
+        "consideration"
+      ],
+      "Breakup fee": [
+        "termination fee",
+        "break fee"
+      ],
+      "MAC clause": [
+        "MAC",
+        "MAE",
+        "material adverse change",
+        "material adverse effect"
+      ],
+      "Reps and warranties": [
+        "representations and warranties",
+        "reps"
+      ],
+      "Closing conditions": [
+        "conditions to close",
+        "conditions precedent"
+      ],
+      "No-shop clause": [
+        "no-shop",
+        "no shop"
+      ],
+      "Working capital peg": [
+        "NWC peg",
+        "working capital adjustment",
+        "WC peg"
+      ],
+      "Go-shop clause": [
+        "go-shop",
+        "go shop"
+      ],
+      "Reverse termination fee": [
+        "reverse breakup fee",
+        "reverse break fee",
+        "RTF"
+      ],
+      "Indemnification cap": [
+        "indemnification",
+        "indemnity cap",
+        "indemnity"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.144; Study Pathway Day 24 and 27."
+  },
+  {
+    "id": "T052",
+    "prompt": "Name a difference between bank debt and high-yield debt.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "High-yield has a higher interest rate"
+      ],
+      "intern": [
+        "Fixed vs. floating rate"
+      ],
+      "analyst": [
+        "Maintenance vs. incurrence covenants"
+      ],
+      "vp": [
+        "Amortizing vs. bullet maturity"
+      ],
+      "cornerOffice": [
+        "Secured vs. unsecured",
+        "Call protection"
+      ]
+    },
+    "aliases": {
+      "High-yield has a higher interest rate": [
+        "higher interest rate",
+        "higher rate",
+        "high yield is more expensive"
+      ],
+      "Fixed vs. floating rate": [
+        "fixed vs floating",
+        "floating rate",
+        "fixed rate",
+        "fixed versus floating"
+      ],
+      "Maintenance vs. incurrence covenants": [
+        "covenants",
+        "maintenance covenants",
+        "incurrence covenants"
+      ],
+      "Amortizing vs. bullet maturity": [
+        "amortization",
+        "bullet maturity",
+        "bullet",
+        "amortizing"
+      ],
+      "Secured vs. unsecured": [
+        "secured",
+        "unsecured",
+        "seniority",
+        "collateral"
+      ],
+      "Call protection": [
+        "non-call period",
+        "callability",
+        "call premium"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.152. Guide is from 2009 and says LIBOR; today it's SOFR."
+  },
+  {
+    "id": "T053",
+    "prompt": "Name a type of debt covenant.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Max Debt/EBITDA"
+      ],
+      "intern": [
+        "Minimum interest coverage"
+      ],
+      "analyst": [
+        "Limit on new debt",
+        "Limit on dividends"
+      ],
+      "vp": [
+        "Limit on asset sales",
+        "CapEx limit"
+      ],
+      "cornerOffice": [
+        "Fixed charge coverage ratio",
+        "Change-of-control clause"
+      ]
+    },
+    "aliases": {
+      "Max Debt/EBITDA": [
+        "max leverage",
+        "leverage covenant",
+        "maximum leverage ratio",
+        "Debt/EBITDA"
+      ],
+      "Minimum interest coverage": [
+        "interest coverage",
+        "interest coverage ratio",
+        "min interest coverage"
+      ],
+      "Limit on new debt": [
+        "debt incurrence limit",
+        "no new debt",
+        "limitation on indebtedness"
+      ],
+      "Limit on dividends": [
+        "restricted payments",
+        "dividend restriction",
+        "dividend limit"
+      ],
+      "Limit on asset sales": [
+        "asset sale restriction",
+        "asset sale covenant"
+      ],
+      "CapEx limit": [
+        "capex covenant",
+        "capex restriction",
+        "max capex"
+      ],
+      "Fixed charge coverage ratio": [
+        "FCCR",
+        "fixed charge coverage"
+      ],
+      "Change-of-control clause": [
+        "change of control",
+        "CoC"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: 400 Questions p.152; Study Pathway Day 15 (credit ratios)."
+  },
+  {
+    "id": "T054",
+    "prompt": "Name an exit option for a PE firm.",
+    "topic": "LBO",
+    "tiers": {
+      "mailroom": [
+        "Sell to a strategic buyer"
+      ],
+      "intern": [
+        "IPO"
+      ],
+      "analyst": [
+        "Sell to another PE firm"
+      ],
+      "vp": [
+        "Dividend recap"
+      ],
+      "cornerOffice": [
+        "Continuation fund",
+        "SPAC merger"
+      ]
+    },
+    "aliases": {
+      "Sell to a strategic buyer": [
+        "strategic sale",
+        "sale to a strategic",
+        "strategic buyer",
+        "trade sale"
+      ],
+      "IPO": [
+        "initial public offering",
+        "going public"
+      ],
+      "Sell to another PE firm": [
+        "secondary buyout",
+        "SBO",
+        "sponsor-to-sponsor",
+        "sale to another sponsor"
+      ],
+      "Dividend recap": [
+        "dividend recapitalization",
+        "div recap"
+      ],
+      "Continuation fund": [
+        "continuation vehicle",
+        "GP-led secondary"
+      ],
+      "SPAC merger": [
+        "SPAC",
+        "de-SPAC"
+      ]
+    },
+    "status": "draft",
+    "notes": "Dividend recap is a partial exit. Source: Study Pathway Day 28."
+  },
+  {
+    "id": "T055",
+    "prompt": "Name an SEC filing.",
+    "topic": "Capital markets",
+    "tiers": {
+      "mailroom": [
+        "10-K"
+      ],
+      "intern": [
+        "10-Q",
+        "8-K"
+      ],
+      "analyst": [
+        "Proxy statement",
+        "S-1"
+      ],
+      "vp": [
+        "Form 4",
+        "13F"
+      ],
+      "cornerOffice": [
+        "13D",
+        "S-4",
+        "424B prospectus"
+      ]
+    },
+    "aliases": {
+      "10-K": [
+        "annual report"
+      ],
+      "10-Q": [
+        "quarterly report"
+      ],
+      "8-K": [
+        "current report"
+      ],
+      "Proxy statement": [
+        "DEF 14A",
+        "proxy"
+      ],
+      "S-1": [
+        "registration statement"
+      ],
+      "Form 4": [
+        "insider trading filing"
+      ],
+      "S-4": [
+        "merger registration statement"
+      ],
+      "424B prospectus": [
+        "424B",
+        "prospectus",
+        "final prospectus"
+      ]
+    },
+    "status": "draft",
+    "notes": "Source: Study Pathway Day 8."
+  },
+  {
+    "id": "T056",
+    "prompt": "Name a step or term in the IPO process.",
+    "topic": "Capital markets",
+    "tiers": {
+      "mailroom": [
+        "Roadshow"
+      ],
+      "intern": [
+        "S-1 filing",
+        "Pricing"
+      ],
+      "analyst": [
+        "Lock-up period",
+        "Bookbuilding"
+      ],
+      "vp": [
+        "Greenshoe option",
+        "Underwriting syndicate"
+      ],
+      "cornerOffice": [
+        "Quiet period",
+        "Testing the waters"
+      ]
+    },
+    "aliases": {
+      "Roadshow": [
+        "road show"
+      ],
+      "S-1 filing": [
+        "S-1",
+        "registration statement",
+        "filing the S-1"
+      ],
+      "Pricing": [
+        "IPO pricing",
+        "price range",
+        "setting the price"
+      ],
+      "Lock-up period": [
+        "lockup",
+        "lock-up"
+      ],
+      "Bookbuilding": [
+        "book building",
+        "building the book",
+        "order book"
+      ],
+      "Greenshoe option": [
+        "greenshoe",
+        "overallotment option",
+        "over-allotment"
+      ],
+      "Underwriting syndicate": [
+        "syndicate",
+        "underwriters"
+      ],
+      "Quiet period": [
+        "quiet"
+      ],
+      "Testing the waters": [
+        "TTW",
+        "test the waters"
+      ]
+    },
+    "status": "draft"
+  }
+]

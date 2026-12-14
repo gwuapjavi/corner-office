@@ -1,0 +1,367 @@
+[
+  {
+    "id": "Q001",
+    "question": "Depreciation goes up $10. Tax rate 40%. How much does cash change?",
+    "answer": 4,
+    "accept": [
+      4
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.76",
+    "status": "draft"
+  },
+  {
+    "id": "Q002",
+    "question": "Depreciation goes up $10. Tax rate 30%. How much does cash change?",
+    "answer": 3,
+    "accept": [
+      3
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "Study Pathway Day 11 (RedBook p.21)",
+    "status": "draft"
+  },
+  {
+    "id": "Q003",
+    "question": "A customer buys $100 on credit (AR up $100). Tax rate 40%. How much does cash change?",
+    "answer": -40,
+    "accept": [
+      -40
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.79",
+    "status": "draft"
+  },
+  {
+    "id": "Q004",
+    "question": "A factory on the Balance Sheet at $100 sells for $80. Tax rate 40%. How much does cash change?",
+    "answer": 88,
+    "accept": [
+      88
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.76 to 77",
+    "status": "draft"
+  },
+  {
+    "id": "Q005",
+    "question": "A $100 salary is replaced with $120 of stock options. Tax rate 40%. How much does cash change?",
+    "answer": 108,
+    "accept": [
+      108
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.77",
+    "status": "draft"
+  },
+  {
+    "id": "Q006",
+    "question": "$20 of prepaid rent is now recognized as an expense. Tax rate 40%. How much does cash change this period?",
+    "answer": 8,
+    "accept": [
+      8
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.80",
+    "status": "draft"
+  },
+  {
+    "id": "Q007",
+    "question": "A $200 expense is incurred but not paid (AP up $200). Tax rate 40%. How much does cash change?",
+    "answer": 80,
+    "accept": [
+      80
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.81 to 82",
+    "status": "draft"
+  },
+  {
+    "id": "Q008",
+    "question": "One month of a prepaid subscription ($100) is recognized as revenue. Tax rate 40%. How much does cash change?",
+    "answer": -40,
+    "accept": [
+      -40
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.83",
+    "status": "draft"
+  },
+  {
+    "id": "Q009",
+    "question": "Pre-tax income is $100 at a 40% tax rate, and half the taxes shift from current to deferred. How much does cash change?",
+    "answer": 20,
+    "accept": [
+      20
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.84 to 85",
+    "status": "draft"
+  },
+  {
+    "id": "Q010",
+    "question": "You write down $200 of Goodwill. Tax rate 40%. How much does Net Income change?",
+    "answer": -120,
+    "accept": [
+      -120
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.78",
+    "status": "draft"
+  },
+  {
+    "id": "Q011",
+    "question": "Inventory that cost $500 sells for $600. Tax rate 40%. How much does Net Income change?",
+    "answer": 60,
+    "accept": [
+      60
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.81",
+    "status": "draft"
+  },
+  {
+    "id": "Q012",
+    "question": "Inventory is written down by $100. Tax rate 30%. How much does cash change?",
+    "answer": 30,
+    "accept": [
+      30
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "Study Pathway Day 4 (RedBook p.38)",
+    "status": "draft"
+  },
+  {
+    "id": "Q013",
+    "question": "A company records $100 of PIK interest. Tax rate 30%. How much does cash change?",
+    "answer": 30,
+    "accept": [
+      30
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "Study Pathway Day 13 (RedBook p.42)",
+    "status": "draft"
+  },
+  {
+    "id": "Q014",
+    "question": "You buy a $100 factory with $100 of debt. After one year: 10% interest, $10 depreciation, $20 of principal repaid, 40% tax. How much does cash change?",
+    "answer": -22,
+    "accept": [
+      -22
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.86",
+    "status": "draft"
+  },
+  {
+    "id": "Q015",
+    "question": "Net Income is $100, D&A is $20, AR rises $10, CapEx is $30, and dividends are $15. What is the net change in cash?",
+    "answer": 65,
+    "accept": [
+      65
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "Study Pathway Day 8",
+    "status": "draft"
+  },
+  {
+    "id": "Q016",
+    "question": "Working capital goes from $50 to $200. What's the change in working capital on the Cash Flow Statement?",
+    "answer": -150,
+    "accept": [
+      -150
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "BIWS Accounting p.95",
+    "status": "draft"
+  },
+  {
+    "id": "Q017",
+    "question": "A $100 machine has a $20 salvage value and a 4-year life. What's the yearly straight-line depreciation?",
+    "answer": 20,
+    "accept": [
+      20
+    ],
+    "tolerance": 0,
+    "topic": "Accounting",
+    "source": "Study Pathway Day 3",
+    "status": "draft"
+  },
+  {
+    "id": "Q018",
+    "question": "You pay $1,000 for a company with $500 of equity and $100 of identified intangibles. How much Goodwill?",
+    "answer": 400,
+    "accept": [
+      400
+    ],
+    "tolerance": 0,
+    "topic": "M&A",
+    "source": "BIWS Accounting p.77 to 78",
+    "status": "draft"
+  },
+  {
+    "id": "Q019",
+    "question": "100 shares trade at $10. There are 10 options with a $5 strike. Diluted shares, using the treasury stock method?",
+    "answer": 105,
+    "accept": [
+      105
+    ],
+    "tolerance": 0,
+    "topic": "Valuation",
+    "source": "Study Pathway Day 17",
+    "status": "draft"
+  },
+  {
+    "id": "Q020",
+    "question": "Risk-free rate 4%, beta 1.2, equity risk premium 5%. What's the cost of equity?",
+    "answer": 10,
+    "accept": [
+      10
+    ],
+    "tolerance": 0,
+    "topic": "Valuation",
+    "source": "Study Pathway Day 19",
+    "status": "draft"
+  },
+  {
+    "id": "Q021",
+    "question": "Year-5 FCF is $100, growth 2%, WACC 8%. What's the terminal value (perpetuity growth)?",
+    "answer": 1700,
+    "accept": [
+      1700
+    ],
+    "tolerance": 0,
+    "topic": "Valuation",
+    "source": "Study Pathway Day 21",
+    "status": "draft"
+  },
+  {
+    "id": "Q022",
+    "question": "Peers trade at 10x EBITDA. Your company has $50 of EBITDA, $100 of net debt and 40 shares. Implied share price?",
+    "answer": 10,
+    "accept": [
+      10
+    ],
+    "tolerance": 0,
+    "topic": "Valuation",
+    "source": "Study Pathway Day 22",
+    "status": "draft"
+  },
+  {
+    "id": "Q023",
+    "question": "A stock trades at $20 and a buyer offers $26. What's the control premium?",
+    "answer": 30,
+    "accept": [
+      30
+    ],
+    "tolerance": 0,
+    "topic": "M&A",
+    "source": "Study Pathway Day 23",
+    "status": "draft"
+  },
+  {
+    "id": "Q024",
+    "question": "A company's revenue grows from $100 to $150 over 3 years. Roughly what's the CAGR?",
+    "answer": 14.5,
+    "accept": [
+      14.5,
+      14,
+      15
+    ],
+    "tolerance": 1,
+    "topic": "Valuation",
+    "source": "Study Pathway Day 18",
+    "status": "draft"
+  },
+  {
+    "id": "Q025",
+    "question": "In an all-stock deal, the buyer's P/E is 20x and it pays 15x for the target. Accretive or dilutive?",
+    "answer": "accretive",
+    "accept": [
+      "accretive"
+    ],
+    "tolerance": 0,
+    "topic": "M&A",
+    "source": "Study Pathway Day 26",
+    "status": "draft"
+  },
+  {
+    "id": "Q026",
+    "question": "Net Income $2,000, 100 shares at $100. The company borrows $1,000 at 5% to buy back stock. Tax rate 40%. New EPS after a year?",
+    "answer": 21.89,
+    "accept": [
+      21.89,
+      21.9
+    ],
+    "tolerance": 0,
+    "topic": "M&A",
+    "source": "BIWS Accounting p.90 to 91",
+    "status": "draft"
+  },
+  {
+    "id": "Q027",
+    "question": "A PE firm doubles its money in 5 years. Roughly what's the IRR?",
+    "answer": 15,
+    "accept": [
+      15,
+      14
+    ],
+    "tolerance": 1,
+    "topic": "LBO",
+    "source": "Study Pathway Day 29 (RedBook p.100)",
+    "status": "draft"
+  },
+  {
+    "id": "Q028",
+    "question": "A PE firm triples its money in 5 years. Roughly what's the IRR?",
+    "answer": 25,
+    "accept": [
+      25,
+      24
+    ],
+    "tolerance": 1,
+    "topic": "LBO",
+    "source": "Study Pathway Day 29 (RedBook p.100)",
+    "status": "draft"
+  },
+  {
+    "id": "Q029",
+    "question": "Buy at 10x $50 of EBITDA with $200 of equity. Exit at 10x $70 of EBITDA with $150 of debt left. Multiple of money?",
+    "answer": 2.75,
+    "accept": [
+      2.75
+    ],
+    "tolerance": 0,
+    "topic": "LBO",
+    "source": "Study Pathway Day 28",
+    "status": "draft"
+  },
+  {
+    "id": "Q030",
+    "question": "Using the Rule of 72, how many years does it take to double money at 9%?",
+    "answer": 8,
+    "accept": [
+      8
+    ],
+    "tolerance": 0,
+    "topic": "LBO",
+    "source": "Study Pathway Day 29",
+    "status": "draft"
+  }
+]

@@ -52,8 +52,10 @@ export function matchAnswer(p: ClimbPrompt, typed: string): ListedAnswer | null 
   const n = normalize(typed);
   if (!n) return null;
   const all = listedAnswers(p);
-  // exact matches first (so a typo can't steal a better exact match)
-  const exact = all.find((a) => a.aliases.includes(n));
+  // exact matches first (so a typo can't steal a better exact match).
+  // Spaces are ignored here, so "10k" matches "10-K" and "pacman" matches "Pac-Man".
+  const squash = (s: string) => s.replace(/ /g, "");
+  const exact = all.find((a) => a.aliases.includes(n)) ?? all.find((a) => a.aliases.some((al) => squash(al) === squash(n)));
   if (exact) return exact;
   const allow = typoAllowance(n.length);
   if (allow === 0) return null;

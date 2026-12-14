@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/import-questions.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "import-questions": "node scripts/import-questions.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

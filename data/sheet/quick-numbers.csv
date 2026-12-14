@@ -1,0 +1,31 @@
+﻿#,Question,Answer,Also accept,Topic,Source,Status
+1,Depreciation goes up $10. Tax rate 40%. How much does cash change?,Up $4,"4;' +4",Accounting,BIWS Accounting p.76,Draft
+2,Depreciation goes up $10. Tax rate 30%. How much does cash change?,Up $3,"3;' +3",Accounting,Study Pathway Day 11 (RedBook p.21),Draft
+3,A customer buys $100 on credit (AR up $100). Tax rate 40%. How much does cash change?,Down $40,-40,Accounting,BIWS Accounting p.79,Draft
+4,A factory on the Balance Sheet at $100 sells for $80. Tax rate 40%. How much does cash change?,Up $88,"88;' +88",Accounting,BIWS Accounting p.76 to 77,Draft
+5,A $100 salary is replaced with $120 of stock options. Tax rate 40%. How much does cash change?,Up $108,"108;' +108",Accounting,BIWS Accounting p.77,Draft
+6,$20 of prepaid rent is now recognized as an expense. Tax rate 40%. How much does cash change this period?,Up $8,"8;' +8",Accounting,BIWS Accounting p.80,Draft
+7,A $200 expense is incurred but not paid (AP up $200). Tax rate 40%. How much does cash change?,Up $80,"80;' +80",Accounting,BIWS Accounting p.81 to 82,Draft
+8,One month of a prepaid subscription ($100) is recognized as revenue. Tax rate 40%. How much does cash change?,Down $40,-40,Accounting,BIWS Accounting p.83,Draft
+9,"Pre-tax income is $100 at a 40% tax rate, and half the taxes shift from current to deferred. How much does cash change?",Up $20,"20;' +20",Accounting,BIWS Accounting p.84 to 85,Draft
+10,You write down $200 of Goodwill. Tax rate 40%. How much does Net Income change?,Down $120,-120,Accounting,BIWS Accounting p.78,Draft
+11,Inventory that cost $500 sells for $600. Tax rate 40%. How much does Net Income change?,Up $60,"60;' +60",Accounting,BIWS Accounting p.81,Draft
+12,Inventory is written down by $100. Tax rate 30%. How much does cash change?,Up $30,"30;' +30",Accounting,Study Pathway Day 4 (RedBook p.38),Draft
+13,A company records $100 of PIK interest. Tax rate 30%. How much does cash change?,Up $30,"30;' +30",Accounting,Study Pathway Day 13 (RedBook p.42),Draft
+14,"You buy a $100 factory with $100 of debt. After one year: 10% interest, $10 depreciation, $20 of principal repaid, 40% tax. How much does cash change?",Down $22,-22,Accounting,BIWS Accounting p.86,Draft
+15,"Net Income is $100, D&A is $20, AR rises $10, CapEx is $30, and dividends are $15. What is the net change in cash?",Up $65,"65;' +65",Accounting,Study Pathway Day 8,Draft
+16,Working capital goes from $50 to $200. What's the change in working capital on the Cash Flow Statement?,-$150.00,-150,Accounting,BIWS Accounting p.95,Draft
+17,A $100 machine has a $20 salvage value and a 4-year life. What's the yearly straight-line depreciation?,$20.00,20,Accounting,Study Pathway Day 3,Draft
+18,"You pay $1,000 for a company with $500 of equity and $100 of identified intangibles. How much Goodwill?",$400.00,400,M&A,BIWS Accounting p.77 to 78,Draft
+19,"100 shares trade at $10. There are 10 options with a $5 strike. Diluted shares, using the treasury stock method?",105,105 shares,Valuation,Study Pathway Day 17,Draft
+20,"Risk-free rate 4%, beta 1.2, equity risk premium 5%. What's the cost of equity?",10%,10,Valuation,Study Pathway Day 19,Draft
+21,"Year-5 FCF is $100, growth 2%, WACC 8%. What's the terminal value (perpetuity growth)?","$1,700.00",1700,Valuation,Study Pathway Day 21,Draft
+22,"Peers trade at 10x EBITDA. Your company has $50 of EBITDA, $100 of net debt and 40 shares. Implied share price?",$10.00,10,Valuation,Study Pathway Day 22,Draft
+23,A stock trades at $20 and a buyer offers $26. What's the control premium?,30%,30,M&A,Study Pathway Day 23,Draft
+24,A company's revenue grows from $100 to $150 over 3 years. Roughly what's the CAGR?,About 14.5%,"14; 14.5; 15",Valuation,Study Pathway Day 18,Draft
+25,"In an all-stock deal, the buyer's P/E is 20x and it pays 15x for the target. Accretive or dilutive?",Accretive,,M&A,Study Pathway Day 26,Draft
+26,"Net Income $2,000, 100 shares at $100. The company borrows $1,000 at 5% to buy back stock. Tax rate 40%. New EPS after a year?",$21.89,"21.89; 21.9",M&A,BIWS Accounting p.90 to 91,Draft
+27,A PE firm doubles its money in 5 years. Roughly what's the IRR?,About 15%,"14; 15",LBO,Study Pathway Day 29 (RedBook p.100),Draft
+28,A PE firm triples its money in 5 years. Roughly what's the IRR?,About 25%,"24; 25",LBO,Study Pathway Day 29 (RedBook p.100),Draft
+29,Buy at 10x $50 of EBITDA with $200 of equity. Exit at 10x $70 of EBITDA with $150 of debt left. Multiple of money?,2.75x,2.75,LBO,Study Pathway Day 28,Draft
+30,"Using the Rule of 72, how many years does it take to double money at 9%?",8 years,8,LBO,Study Pathway Day 29,Draft

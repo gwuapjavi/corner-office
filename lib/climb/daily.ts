@@ -1,6 +1,9 @@
 // Picks today's 7 Daily Climb questions. Same date = same questions for everyone.
-// The bank is shuffled once (with a fixed seed), then each day takes the next 7.
-// It only repeats after it runs through the whole bank, so add questions to go longer.
+// Only questions marked "checked" in the sheet are in the rotation. Until there
+// are at least 7 checked ones, drafts fill in so the game never breaks
+// (needs-fix questions are never used).
+// The pool is shuffled once (with a fixed seed), then each day takes the next 7.
+// It only repeats after it runs through the whole pool, so add questions to go longer.
 
 import { CLIMB_PROMPTS, type ClimbPrompt } from "./bank";
 
@@ -17,8 +20,11 @@ function seeded(seed: number) {
   };
 }
 
+const CHECKED = CLIMB_PROMPTS.filter((p) => p.status === "checked");
+const POOL = CHECKED.length >= PER_DAY ? CHECKED : CLIMB_PROMPTS.filter((p) => p.status !== "needs-fix");
+
 const SHUFFLED: ClimbPrompt[] = (() => {
-  const list = [...CLIMB_PROMPTS];
+  const list = [...POOL];
   const rand = seeded(7011);
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(rand() * (i + 1));
