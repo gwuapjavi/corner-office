@@ -251,6 +251,9 @@
         "common shares",
         "common equity"
       ],
+      "Retained earnings": [
+        "RE"
+      ],
       "Additional paid-in capital": [
         "APIC",
         "paid-in capital"
@@ -1245,7 +1248,8 @@
       ],
       "Term loan": [
         "TL",
-        "bank debt"
+        "bank debt",
+        "TLA"
       ],
       "High-yield bonds": [
         "HY bonds",
@@ -1542,7 +1546,8 @@
     "aliases": {
       "Term loan": [
         "TL",
-        "bank debt"
+        "bank debt",
+        "TLA"
       ],
       "Bonds": [
         "notes",
@@ -3440,11 +3445,13 @@
         "MAC",
         "MAE",
         "material adverse change",
-        "material adverse effect"
+        "material adverse effect",
+        "MAE clause"
       ],
       "Reps and warranties": [
         "representations and warranties",
-        "reps"
+        "reps",
+        "R&W"
       ],
       "Closing conditions": [
         "conditions to close",
