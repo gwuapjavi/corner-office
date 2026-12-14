@@ -11,7 +11,7 @@ const KEYS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "back", "0", "enter"]
 
 export default function NumberPad({ onDigit, onBackspace, onSubmit, disabled }: Props) {
   return (
-    <div className="grid w-full max-w-xs grid-cols-3 gap-2">
+    <div className="grid w-full grid-cols-3 gap-2">
       {KEYS.map((key) => {
         const isEnter = key === "enter";
         const isBack = key === "back";
@@ -22,13 +22,15 @@ export default function NumberPad({ onDigit, onBackspace, onSubmit, disabled }: 
             disabled={disabled}
             aria-label={isEnter ? "Submit" : isBack ? "Delete" : key}
             onClick={() => (isEnter ? onSubmit() : isBack ? onBackspace() : onDigit(key))}
-            className={`h-14 touch-manipulation rounded-lg text-2xl font-semibold transition active:scale-95 disabled:opacity-40 ${
+            className={`px-btn h-11 text-[16px] sm:h-12 sm:text-[18px] ${
               isEnter
-                ? "bg-amber-400 text-slate-950 hover:bg-amber-300"
-                : "bg-slate-800 text-slate-100 hover:bg-slate-700"
+                ? "bg-gold text-ink"
+                : isBack
+                  ? "bg-[#5a2a3a] text-[#ffd0d8]"
+                  : "bg-[#2b2552] text-[#e8e4ff]"
             }`}
           >
-            {isEnter ? "✓" : isBack ? "⌫" : key}
+            {isEnter ? "OK" : isBack ? "◀" : key}
           </button>
         );
       })}

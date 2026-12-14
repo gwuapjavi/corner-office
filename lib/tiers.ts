@@ -1,11 +1,11 @@
 // The six tiers a prompt can land on. Shared by both game modes.
 export const TIERS = [
-  { id: "wrong", name: "Wrong", points: 0, emoji: "⬛", color: "bg-slate-700" },
-  { id: "mailroom", name: "Mailroom", points: 10, emoji: "🟫", color: "bg-amber-800" },
-  { id: "intern", name: "Intern", points: 30, emoji: "🟨", color: "bg-yellow-400" },
-  { id: "analyst", name: "Analyst", points: 60, emoji: "🟩", color: "bg-emerald-500" },
-  { id: "vp", name: "VP", points: 85, emoji: "🟦", color: "bg-sky-500" },
-  { id: "corner", name: "Corner Office", points: 100, emoji: "🟪", color: "bg-violet-500" },
+  { id: "wrong", name: "Wrong", points: 0, emoji: "⬛", hex: "#4a4a5a" },
+  { id: "mailroom", name: "Mailroom", points: 10, emoji: "🟫", hex: "#9a5a32" },
+  { id: "intern", name: "Intern", points: 30, emoji: "🟨", hex: "#f0c83a" },
+  { id: "analyst", name: "Analyst", points: 60, emoji: "🟩", hex: "#3fbf6a" },
+  { id: "vp", name: "VP", points: 85, emoji: "🟦", hex: "#3a9ae8" },
+  { id: "corner", name: "Corner Office", points: 100, emoji: "🟪", hex: "#a35ce8" },
 ] as const;
 
 export type TierId = (typeof TIERS)[number]["id"];

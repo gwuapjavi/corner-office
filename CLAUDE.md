@@ -61,3 +61,14 @@ Accounts, leaderboards, multiplayer, payments. Don't build these.
 ## Next.js note
 This project uses a recent Next.js version. See `AGENTS.md` and check
 `node_modules/next/dist/docs/` before writing Next.js code.
+
+## Visual identity (pixel-art tower)
+- Retro 2D pixel art, all drawn in code on a low-res canvas (~200px wide) and scaled up by a whole number (`image-rendering: pixelated`). No image files.
+- Art engine lives in `lib/scene/`: `core.ts` (helpers, tiny 3x5 font, constants), `rooms.ts` (office interiors), `tower.ts` (facades, ledges, spire, elevator, street), `sky.ts` (sky bands, Earth, stars, clouds, planes, skyline), `render.ts` (draw order). `components/TowerScene.tsx` runs the camera.
+- The tower has 7 zones of 10 floors (see `lib/zones.ts`). These are only for looks and labels; scoring tiers in `lib/tiers.ts` are separate.
+  - 0 = B1 basement mailroom (everyone starts here), 1-9 Intern, 10-19 Analyst, 20-29 Associate, 30-39 VP (above the skyline), 40-49 Director (in the clouds), 50-59 MD (above the atmosphere, Earth below), 60-70 Top Floor Boss (space). Floor 70 is "The Corner Office".
+- Only the player's current floor is drawn cut open (the office interior); it dissolves in when the elevator stops. Other floors show the facade.
+- The home page pans only up to the clouds on purpose: the upper floors are a reward, don't reveal them there.
+- Fonts: Press Start 2P (`font-pixel`) for labels/buttons/numbers, VT323 (`font-term`) for readable text. UI pieces are CSS classes in `app/globals.css` (`px-panel`, `px-btn`, `px-lcd`, `px-led`, `px-outline`).
+- Avoid: rounded cards, smooth gradients, SaaS dashboard look, stock imagery.
+- Dev-only preview of any floor: `/dev/tower?floor=42` (404s in production).

@@ -1,18 +1,22 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import Hud from "@/components/Hud";
 import NumberPad from "@/components/NumberPad";
-import Results from "@/components/Results";
+import ResultsPanel from "@/components/ResultsPanel";
+import TowerScene from "@/components/TowerScene";
+import { useInsets } from "@/components/useInsets";
 import { generateCountProblems, type CountProblem } from "@/lib/count/generate";
 import { COUNT_TIME_LIMIT, countTier } from "@/lib/count/scoring";
 import { getEasternDateKey } from "@/lib/date";
-import { getTier, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
+import { floorReached, getTier, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
 type Feedback = { tier: TierId; answer: number };
 
 const FEEDBACK_MS = 1200; // how long the "you got X" flash stays up
 const MAX_DIGITS = 6;
+const HUD_HEIGHT = 64;
 
 // Today's result is saved in the browser so a refresh doesn't give a replay.
 const storageKey = (dateKey: string) => `corner-office:count:${dateKey}`;
@@ -36,9 +40,15 @@ export default function CountGame() {
   const [remaining, setRemaining] = useState(COUNT_TIME_LIMIT);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
   const [shake, setShake] = useState(false);
+  const [shownFloor, setShownFloor] = useState(0); // what the elevator display reads
 
   const startedAt = useRef(0); // when the current problem appeared
   const answered = useRef(false); // stops a problem from being scored twice
+  const containerRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const insets = useInsets(containerRef, panelRef, HUD_HEIGHT);
+
+  const towerFloor = floorReached(results);
 
   // Work out today's date and problems once the page loads in the browser.
   useEffect(() => {
@@ -145,87 +155,116 @@ export default function CountGame() {
     return () => window.removeEventListener("keydown", onKey);
   }, [phase, start, addDigit, backspace, submit]);
 
-  if (phase === "loading") return null;
-
-  if (phase === "intro") {
-    return (
-      <div className="flex max-w-sm flex-col items-center gap-6 text-center">
-        <h1 className="text-4xl font-bold">Daily Count</h1>
-        <p className="text-slate-300">
-          {PROMPTS_PER_DAY} mental math problems. {COUNT_TIME_LIMIT} seconds each. The faster you
-          answer, the higher you climb.
-        </p>
-        <p className="text-sm text-slate-400">
-          Wrong guesses don&apos;t end the problem, they just cost you time.
-        </p>
-        <button
-          type="button"
-          onClick={start}
-          className="w-full rounded-lg bg-amber-400 py-3 text-lg font-semibold text-slate-950 hover:bg-amber-300"
-        >
-          Start
-        </button>
-      </div>
-    );
-  }
-
-  if (phase === "done") {
-    return <Results modeName="Daily Count" dateKey={dateKey} tiers={results} />;
-  }
-
   const problem = problems[index];
-  const timePct = (remaining / COUNT_TIME_LIMIT) * 100;
+  const secondsLeft = Math.ceil(remaining);
+  const lastTier = feedback ? getTier(feedback.tier) : null;
 
   return (
-    <div className="flex w-full max-w-xs flex-col items-center gap-5">
-      <div className="flex w-full justify-between text-sm text-slate-400">
-        <span>
-          {index + 1} / {PROMPTS_PER_DAY}
-        </span>
-        <span>{Math.ceil(remaining)}s</span>
-      </div>
+    <div ref={containerRef} className="fixed inset-0 overflow-hidden">
+      <TowerScene floor={towerFloor} insets={insets} onFloorChange={setShownFloor} />
 
-      {/* Timer bar */}
-      <div className="h-2 w-full overflow-hidden rounded-full bg-slate-800">
+      <Hud
+        floor={shownFloor}
+        climbing={shownFloor < towerFloor}
+        right={
+          phase === "playing" ? (
+            <div className="px-led flex h-11 shrink-0 items-center px-2 font-pixel text-[12px] text-[#e8e4ff]">
+              {index + 1}/{PROMPTS_PER_DAY}
+            </div>
+          ) : null
+        }
+      />
+
+      {/* Big tier stamp over the tower after each answer */}
+      {lastTier && phase === "playing" && (
         <div
-          className={`h-full ${remaining <= 4 ? "bg-rose-500" : "bg-amber-400"}`}
-          style={{ width: `${timePct}%` }}
-        />
-      </div>
-
-      <div className="flex h-32 flex-col items-center justify-center text-center">
-        <p className="text-sm uppercase tracking-widest text-slate-400">{problem.label}</p>
-        <p className="text-4xl font-bold">{problem.prompt}</p>
-        {problem.unit && <p className="text-sm text-slate-500">{problem.unit}</p>}
-      </div>
-
-      {feedback ? (
-        <div className="flex h-16 flex-col items-center justify-center">
-          <p
-            className={`text-2xl font-bold ${feedback.tier === "wrong" ? "text-rose-400" : "text-amber-400"}`}
-          >
-            {feedback.tier === "wrong" ? "Time's up" : getTier(feedback.tier).name}
-          </p>
-          {feedback.tier === "wrong" && (
-            <p className="text-sm text-slate-400">Answer: {feedback.answer}</p>
-          )}
-        </div>
-      ) : (
-        <div
-          className={`flex h-16 w-full items-center justify-center rounded-lg border-2 text-3xl font-semibold ${
-            shake ? "animate-shake border-rose-500" : "border-slate-700"
-          }`}
+          key={index}
+          className="pointer-events-none absolute z-10 flex flex-col items-center"
+          style={{ top: HUD_HEIGHT + 12, left: insets.left, right: insets.right }}
         >
-          {input || <span className="text-slate-600">?</span>}
+          <p
+            className="animate-stamp px-outline font-pixel text-[22px] uppercase sm:text-[30px]"
+            style={{ color: feedback?.tier === "wrong" ? "#ff5a6a" : lastTier.hex }}
+          >
+            {feedback?.tier === "wrong" ? "TIME!" : `${lastTier.name}!`}
+          </p>
+          {lastTier.points > 0 && (
+            <p className="animate-rise px-outline-sm mt-2 font-pixel text-[12px] text-gold">
+              +{lastTier.points / 10} FLOORS
+            </p>
+          )}
         </div>
       )}
 
-      <NumberPad
-        onDigit={addDigit}
-        onBackspace={backspace}
-        onSubmit={submit}
-        disabled={!!feedback}
-      />
+      {/* The control panel: bottom on phones, right side on big screens */}
+      <div
+        ref={panelRef}
+        className="absolute inset-x-0 bottom-0 z-20 flex justify-center p-2 lg:inset-x-auto lg:bottom-auto lg:right-10 lg:top-1/2 lg:w-[440px] lg:-translate-y-1/2 lg:p-0"
+      >
+        {phase !== "loading" && (
+          <div className="px-panel w-full max-w-md p-3 sm:p-4">
+            {phase === "intro" && (
+              <div className="flex flex-col items-center gap-3 text-center">
+                <h1 className="font-pixel text-[18px] text-gold">DAILY COUNT</h1>
+                <p className="text-[22px] leading-tight text-[#e8e4ff]">
+                  {PROMPTS_PER_DAY} mental math problems. {COUNT_TIME_LIMIT} seconds each.
+                  <br />
+                  Answer fast, ride the elevator up.
+                </p>
+                <p className="text-[18px] leading-tight text-[#8a84b8]">
+                  Everyone starts in the mailroom. Wrong guesses just cost you time.
+                </p>
+                <button type="button" onClick={start} className="px-btn w-full bg-gold py-3 text-[14px] text-ink">
+                  START
+                </button>
+              </div>
+            )}
+
+            {phase === "playing" && problem && (
+              <div className="flex flex-col gap-2 sm:gap-3">
+                {/* timer: one block per second */}
+                <div className="flex gap-[3px]" aria-label={`${secondsLeft} seconds left`}>
+                  {Array.from({ length: COUNT_TIME_LIMIT }, (_, i) => (
+                    <div
+                      key={i}
+                      className={`h-3 flex-1 border-2 border-ink ${secondsLeft <= 4 && i < secondsLeft ? "animate-blink" : ""}`}
+                      style={{
+                        background:
+                          i >= secondsLeft ? "#14112a" : secondsLeft <= 4 ? "#ff5a6a" : secondsLeft <= 8 ? "#ffd23f" : "#3fbf6a",
+                      }}
+                    />
+                  ))}
+                </div>
+
+                <div className="text-center">
+                  <p className="font-pixel text-[9px] uppercase text-gold">{problem.label}</p>
+                  <p data-prompt className="text-[40px] leading-none text-white sm:text-[44px]">{problem.prompt}</p>
+                  {problem.unit && <p className="text-[18px] leading-none text-[#8a84b8]">{problem.unit}</p>}
+                </div>
+
+                <div
+                  className={`px-lcd flex h-12 items-center sm:h-14 justify-center text-[40px] ${shake ? "animate-shake" : ""}`}
+                  style={shake ? { color: "#ff5a6a" } : undefined}
+                >
+                  {feedback ? (
+                    feedback.tier === "wrong" ? (
+                      <span className="text-[#ff8a96]">ANSWER: {feedback.answer}</span>
+                    ) : (
+                      <span>{problem.answer} ✓</span>
+                    )
+                  ) : (
+                    input || <span className="animate-blink text-[#2f6a44]">_</span>
+                  )}
+                </div>
+
+                <NumberPad onDigit={addDigit} onBackspace={backspace} onSubmit={submit} disabled={!!feedback} />
+              </div>
+            )}
+
+            {phase === "done" && <ResultsPanel modeName="Daily Count" dateKey={dateKey} tiers={results} />}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

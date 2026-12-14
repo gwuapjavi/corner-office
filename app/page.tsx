@@ -1,23 +1,38 @@
 import Link from "next/link";
+import TowerScene from "@/components/TowerScene";
+
+const TOP = 170;
+const BOTTOM = 190;
 
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col items-center justify-center gap-8 p-8 text-center">
-      <div className="space-y-2">
-        <h1 className="text-5xl font-bold tracking-tight">Corner Office</h1>
-        <p className="text-slate-400">Climb the tower. New prompts every day at midnight Eastern.</p>
+    <main className="fixed inset-0 overflow-hidden">
+      {/* The camera slowly pans up the tower to the clouds and back. What's above is a secret. */}
+      <TowerScene floor={0} mode="attract" insets={{ top: TOP, right: 0, bottom: BOTTOM, left: 0 }} />
+
+      <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-col items-center px-4 pt-8 text-center sm:pt-12">
+        <h1 className="px-outline font-pixel text-[30px] leading-[1.15] text-gold sm:text-[44px] lg:text-[64px]">
+          CORNER
+          <br />
+          OFFICE
+        </h1>
+        <p className="px-outline-sm mt-4 text-[24px] uppercase leading-none text-white">
+          70 floors. One office at the top.
+        </p>
       </div>
 
-      <div className="flex w-full max-w-xs flex-col gap-3">
-        <Link
-          href="/count"
-          className="rounded-lg bg-amber-400 py-3 font-semibold text-slate-950 hover:bg-amber-300"
-        >
-          Daily Count
-        </Link>
-        <span className="rounded-lg border border-slate-700 py-3 text-slate-500">
-          Daily Climb · coming soon
-        </span>
+      <div className="absolute inset-x-0 bottom-0 flex justify-center p-3 pb-6">
+        <div className="px-panel flex w-full max-w-sm flex-col gap-3 p-4">
+          <Link href="/count" className="px-btn block bg-gold py-3 text-center text-[14px] text-ink">
+            DAILY COUNT
+          </Link>
+          <button type="button" disabled className="px-btn bg-[#2b2552] py-3 text-[12px] text-[#e8e4ff]">
+            DAILY CLIMB · SOON
+          </button>
+          <p className="text-center text-[18px] leading-none text-[#8a84b8]">
+            New prompts every day at midnight ET
+          </p>
+        </div>
       </div>
     </main>
   );
