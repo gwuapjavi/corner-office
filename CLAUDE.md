@@ -55,6 +55,15 @@ An office tower you climb. Mechanics are inspired by Krillion, but the look, col
 - AI grading must run server-side (an API route / server action), never in client code.
 - For local dev, use `.env.local` (already gitignored).
 
+## AI grading safety (app/api/grade/route.ts + lib/climb/guard.ts)
+- Only grades prompts in today's (or yesterday's) puzzle; any prompt before launch so the TEST bar works.
+- Order: list match (free) → injection filter (rejects without AI) → per-day cache → circuit breaker → rate limits → Haiku.
+- Limits in `LIMITS` in guard.ts: 20/min and 150/day per IP (IPs are hashed), 20k/day site-wide.
+- Haiku call: thinking off, max 300 output tokens, 4.5s timeout, no retries. AI can never award Corner Office.
+- Answers capped at 80 chars. Any failure → browser treats the guess as "grader offline" and only the list counts.
+- Upstash Redis (Vercel Storage, env KV_REST_API_URL/KV_REST_API_TOKEN) makes limits shared across servers and saves every AI grade to `ai-grades:YYYY-MM-DD` for 60 days. Without it, falls back to memory + Vercel logs (`ai-grade` events).
+- GET /api/grade reports whether the key and Redis are set up.
+
 ## Not in v1
 Accounts, leaderboards, multiplayer, payments. Don't build these.
 

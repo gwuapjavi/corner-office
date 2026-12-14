@@ -28,7 +28,8 @@ export async function gradeAnswer(prompt: ClimbPrompt, answer: string): Promise<
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ promptId: prompt.id, answer: typed }),
-      signal: AbortSignal.timeout(10_000),
+      // The server gives up on the AI after ~4.5s; this is a safety net on top.
+      signal: AbortSignal.timeout(6_000),
     });
     if (!res.ok) {
       const err = (await res.json().catch(() => ({}))) as { why?: string };
@@ -43,7 +44,7 @@ export async function gradeAnswer(prompt: ClimbPrompt, answer: string): Promise<
       source: "ai",
     };
   } catch (e) {
-    const why = e instanceof Error && e.name === "TimeoutError" ? "took over 10s" : e instanceof Error ? e.message : "";
+    const why = e instanceof Error && e.name === "TimeoutError" ? "took over 6s" : e instanceof Error ? e.message : "";
     return { answer: typed, tier: "wrong", name: typed, note: "", source: "none", offline: true, why };
   }
 }
