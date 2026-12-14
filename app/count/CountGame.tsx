@@ -9,7 +9,8 @@ import TowerScene from "@/components/TowerScene";
 import { useInsets } from "@/components/useInsets";
 import { generateCountProblems, type CountProblem } from "@/lib/count/generate";
 import { COUNT_TIME_LIMIT, countTier } from "@/lib/count/scoring";
-import { getEasternDateKey } from "@/lib/date";
+import { playDateKey } from "@/lib/testMode";
+import TestBar from "@/components/TestBar";
 import { floorReached, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
@@ -53,7 +54,7 @@ export default function CountGame() {
 
   // Work out today's date and problems once the page loads in the browser.
   useEffect(() => {
-    const key = getEasternDateKey();
+    const key = playDateKey();
     const saved = loadSaved(key);
     /* eslint-disable react-hooks/set-state-in-effect -- reading the browser clock and storage has to happen after load */
     setDateKey(key);
@@ -174,6 +175,8 @@ export default function CountGame() {
           ) : null
         }
       />
+
+      <TestBar dateKey={dateKey} storageKey={storageKey(dateKey)} />
 
       {/* Big tier stamp over the tower after each answer */}
       {feedback && phase === "playing" && (

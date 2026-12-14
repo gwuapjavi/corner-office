@@ -80,3 +80,7 @@ This project uses a recent Next.js version. See `AGENTS.md` and check
 - Status: only `checked` questions go in the daily rotation. If fewer than 7 technicals are checked, drafts fill in (needs-fix never used). Question ids come from the sheet's `#` column: never renumber after launch.
 - Sheet notes are passed to the AI grader as author notes.
 - Quick numbers are imported but not used by any mode yet.
+
+## Test tools
+- Before launch (and in local dev) both games show a TEST bar: ◀ ▶ to play other days (`?day=YYYY-MM-DD`), ↺ REPLAY to clear that day's saved result. Logic in `lib/testMode.ts`; it turns off automatically at midnight ET on 2027-01-11.
+- After launch, test with a private/incognito window, or locally with `npm run dev`.

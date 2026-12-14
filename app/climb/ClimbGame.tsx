@@ -10,7 +10,8 @@ import type { ClimbPrompt } from "@/lib/climb/bank";
 import { getClimbPrompts } from "@/lib/climb/daily";
 import { gradeAnswer, type ClimbPick } from "@/lib/climb/grade";
 import { DEPTHS, listedAnswers, normalize } from "@/lib/climb/match";
-import { getEasternDateKey } from "@/lib/date";
+import { playDateKey } from "@/lib/testMode";
+import TestBar from "@/components/TestBar";
 import { floorReached, getTier, PROMPTS_PER_DAY } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
@@ -91,7 +92,7 @@ export default function ClimbGame() {
   const towerFloor = floorReached(tiers);
 
   useEffect(() => {
-    const key = getEasternDateKey();
+    const key = playDateKey();
     const saved = loadSaved(key);
     /* eslint-disable react-hooks/set-state-in-effect -- reading the browser clock and storage has to happen after load */
     setDateKey(key);
@@ -236,6 +237,8 @@ export default function ClimbGame() {
           ) : null
         }
       />
+
+      <TestBar dateKey={dateKey} storageKey={storageKey(dateKey)} />
 
       {feedback && phase === "playing" && (
         <TierStamp
