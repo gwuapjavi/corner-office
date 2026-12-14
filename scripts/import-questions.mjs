@@ -86,6 +86,8 @@ function findCsv(word) {
     .filter((f) => f.toLowerCase().endsWith(".csv") && f.toLowerCase().includes(word))
     .map((f) => path.join(SHEET_DIR, f))
     .sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs); // newest first
+  if (files.length > 1)
+    console.warn(`[import-questions] More than one "${word}" CSV in data/sheet. Using ${path.basename(files[0])}. Delete the old one so there's no mix-up.`);
   return files[0] ?? null;
 }
 

@@ -74,7 +74,7 @@ This project uses a recent Next.js version. See `AGENTS.md` and check
 - Dev-only preview of any floor: `/dev/tower?floor=42` (404s in production).
 
 ## Questions (from Javi's sheet)
-- Source of truth is Javi's Google Sheet. He exports two CSVs into `data/sheet/` (any name containing "technical" or "quick" works; newest file wins).
+- Source of truth is Javi's Google Sheet. He exports two CSVs into `data/sheet/` (any name containing "technical" or "quick" works; keep only one of each, the script warns if there are two).
 - `scripts/import-questions.mjs` turns them into `data/technicals.json` and `data/quick-numbers.json`. Run with `npm run import-questions`; it also runs on every build (`prebuild`), so Vercel always uses the CSVs in the repo. Bad rows are skipped and listed, never fatal.
 - Don't hand-edit the generated JSON. Aliases (abbreviations people type) live in `data/aliases.json`, keyed by answer text; aliases that collide with another answer on the same question are dropped automatically.
 - Status: only `checked` questions go in the daily rotation. If fewer than 7 technicals are checked, drafts fill in (needs-fix never used). Question ids come from the sheet's `#` column: never renumber after launch.
