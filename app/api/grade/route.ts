@@ -70,9 +70,10 @@ export async function POST(request: Request) {
   const cached = cache.get(key);
   if (cached) return Response.json({ ...cached, source: "ai" });
 
-  if (!process.env.ANTHROPIC_API_KEY) return Response.json({ error: "grading-unavailable" }, { status: 503 });
+  if (!process.env.ANTHROPIC_API_KEY)
+    return Response.json({ error: "grading-unavailable", why: "no key on the server (add it in Vercel, then redeploy)" }, { status: 503 });
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (rateLimited(ip)) return Response.json({ error: "rate-limited" }, { status: 429 });
+  if (rateLimited(ip)) return Response.json({ error: "rate-limited", why: "too many guesses this minute" }, { status: 429 });
 
   const accepted = DEPTHS.map((d) => `${d}: ${prompt.answers[d].map((a) => a.split("|")[0].trim()).join("; ")}`).join("\n");
   const safeAnswer = answer.replace(/[<>]/g, "");
@@ -102,11 +103,17 @@ export async function POST(request: Request) {
     console.log(JSON.stringify({ event: "ai-grade", promptId: prompt.id, answer, ...grade }));
     return Response.json({ ...grade, source: "ai" });
   } catch (error) {
-    if (error instanceof Anthropic.RateLimitError) return Response.json({ error: "rate-limited" }, { status: 429 });
-    if (error instanceof Anthropic.AuthenticationError) console.error("Anthropic API key is invalid");
-    else if (error instanceof Anthropic.APIError) console.error(`Anthropic API error ${error.status}: ${error.message}`);
-    else console.error("Grading failed", error);
-    return Response.json({ error: "grading-failed" }, { status: 502 });
+    // `why` is a short, safe label the game shows during pre-launch testing.
+    let why = "unknown error";
+    if (error instanceof Anthropic.RateLimitError) why = "rate limited by Anthropic";
+    else if (error instanceof Anthropic.AuthenticationError) why = "key rejected (wrong or deleted key)";
+    else if (error instanceof Anthropic.PermissionDeniedError) why = "key not allowed to use this model";
+    else if (error instanceof Anthropic.APIConnectionTimeoutError) why = "Anthropic took too long";
+    else if (error instanceof Anthropic.APIConnectionError) why = "couldn't connect to Anthropic";
+    else if (error instanceof Anthropic.APIError && /credit|billing|balance/i.test(error.message)) why = "out of credits (add some in Billing)";
+    else if (error instanceof Anthropic.APIError) why = `Anthropic error ${error.status}`;
+    console.error(`Grading failed: ${why}`, error instanceof Anthropic.APIError ? error.message : error);
+    return Response.json({ error: "grading-failed", why }, { status: 502 });
   }
 }
 

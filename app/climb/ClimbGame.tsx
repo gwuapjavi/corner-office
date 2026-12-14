@@ -10,7 +10,7 @@ import type { ClimbPrompt } from "@/lib/climb/bank";
 import { getClimbPrompts } from "@/lib/climb/daily";
 import { gradeAnswer, type ClimbPick } from "@/lib/climb/grade";
 import { DEPTHS, listedAnswers, normalize } from "@/lib/climb/match";
-import { playDateKey } from "@/lib/testMode";
+import { playDateKey, testToolsOn } from "@/lib/testMode";
 import TestBar from "@/components/TestBar";
 import { floorReached, getTier, PROMPTS_PER_DAY } from "@/lib/tiers";
 
@@ -75,7 +75,7 @@ export default function ClimbGame() {
   const [grading, setGrading] = useState(false);
   const [feedback, setFeedback] = useState<ClimbPick | null>(null);
   const [shownFloor, setShownFloor] = useState(0);
-  const [miss, setMiss] = useState<{ text: string; offline: boolean } | null>(null);
+  const [miss, setMiss] = useState<{ text: string; offline: boolean; why?: string } | null>(null);
   const [tries, setTries] = useState<string[]>([]);
 
   const startedAt = useRef(0);
@@ -167,7 +167,7 @@ export default function ClimbGame() {
       if (answered.current) return;
 
       if (pick.tier !== "wrong") return finish(pick);
-      setMiss({ text: typed, offline: !!pick.offline });
+      setMiss({ text: typed, offline: !!pick.offline, why: pick.why });
       if (pick.offline) triesRef.current = triesRef.current.slice(0, -1); // let them retry it
       missed();
       if (timeUp.current) timeOut();
@@ -333,13 +333,13 @@ export default function ClimbGame() {
                     enterKeyHint="go"
                     className="px-lcd h-14 w-full px-3 text-center text-[30px] outline-none placeholder:text-[#2f6a44]"
                   />
-                  <p className="mt-1 h-5 truncate text-center text-[18px] leading-5" aria-live="polite">
+                  <p className="mt-1 min-h-5 text-center text-[18px] leading-5" aria-live="polite">
                     {grading ? (
                       <span className="text-[#8a84b8]">Checking...</span>
                     ) : miss ? (
                       <span className="text-[#ff8a96]">
                         ✗ {miss.text}
-                        {miss.offline ? " (grader offline, try another)" : ""}
+                        {miss.offline ? (testToolsOn() && miss.why ? ` (grader: ${miss.why})` : " (grader offline, try another)") : ""}
                         {tries.length > 1 ? ` · ${tries.length} tries` : ""}
                       </span>
                     ) : null}
