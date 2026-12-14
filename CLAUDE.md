@@ -84,3 +84,7 @@ This project uses a recent Next.js version. See `AGENTS.md` and check
 ## Test tools
 - Before launch (and in local dev) both games show a TEST bar: ◀ ▶ to play other days (`?day=YYYY-MM-DD`), ↺ REPLAY to clear that day's saved result. Logic in `lib/testMode.ts`; it turns off automatically at midnight ET on 2027-01-11.
 - After launch, test with a private/incognito window, or locally with `npm run dev`.
+
+## Sound
+- 8-bit sound effects synthesized with the Web Audio API in `lib/sound.ts` (no audio files). Mute button (♪) in the HUD, saved in localStorage.
+- Hooks: START jingle, number pad clicks, wrong-guess buzz, tick in the last 5 seconds, tier fanfare from `TierStamp` (deeper tier = longer), floor blips and arrival ding from `Hud`, end-of-day tune.

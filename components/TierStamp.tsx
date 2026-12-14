@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect } from "react";
+import { sfx } from "@/lib/sound";
 import { getTier, type TierId } from "@/lib/tiers";
 
 type Props = { tier: TierId; top: number; left: number; right: number; wrongLabel?: string };
@@ -6,6 +10,7 @@ type Props = { tier: TierId; top: number; left: number; right: number; wrongLabe
 export default function TierStamp({ tier, top, left, right, wrongLabel = "TIME!" }: Props) {
   const t = getTier(tier);
   const wrong = tier === "wrong";
+  useEffect(() => sfx.tier(tier), [tier]);
   return (
     <div className="pointer-events-none absolute z-10 flex flex-col items-center" style={{ top, left, right }}>
       <p

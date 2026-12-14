@@ -12,6 +12,7 @@ import { gradeAnswer, type ClimbPick } from "@/lib/climb/grade";
 import { DEPTHS, listedAnswers, normalize } from "@/lib/climb/match";
 import { playDateKey, testToolsOn } from "@/lib/testMode";
 import TestBar from "@/components/TestBar";
+import { sfx } from "@/lib/sound";
 import { floorReached, getTier, PROMPTS_PER_DAY } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
@@ -118,6 +119,7 @@ export default function ClimbGame() {
   }, []);
 
   const start = useCallback(() => {
+    sfx.start();
     setPicks([]);
     setIndex(0);
     setPhase("playing");
@@ -146,6 +148,7 @@ export default function ClimbGame() {
       const n = normalize(typed);
       const missed = () => {
         setInput("");
+        sfx.wrong();
         // Replay the shake without re-creating the input, so the phone keyboard stays open.
         const el = inputRef.current;
         if (el) {
@@ -221,6 +224,19 @@ export default function ClimbGame() {
   // Show the clock in 2-second blocks so the bar has 15 segments like Daily Count.
   const blocksLeft = Math.ceil(remaining / 2);
   const secondsLeft = Math.ceil(remaining);
+
+  // Sounds: tick in the last 5 seconds, a tune when the day is done.
+  const lastTick = useRef(0);
+  useEffect(() => {
+    if (phase !== "playing" || feedback || secondsLeft > 5 || secondsLeft < 1 || lastTick.current === secondsLeft) return;
+    lastTick.current = secondsLeft;
+    sfx.tick(secondsLeft);
+  }, [phase, feedback, secondsLeft]);
+  const prevPhase = useRef(phase);
+  useEffect(() => {
+    if (prevPhase.current === "playing" && phase === "done") setTimeout(() => sfx.finish(towerFloor), 600);
+    prevPhase.current = phase;
+  }, [phase, towerFloor]);
 
   return (
     <div ref={containerRef} className="fixed inset-0 overflow-hidden">

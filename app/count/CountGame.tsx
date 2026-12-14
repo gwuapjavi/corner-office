@@ -11,6 +11,7 @@ import { generateCountProblems, type CountProblem } from "@/lib/count/generate";
 import { COUNT_TIME_LIMIT, countTier } from "@/lib/count/scoring";
 import { playDateKey } from "@/lib/testMode";
 import TestBar from "@/components/TestBar";
+import { sfx } from "@/lib/sound";
 import { floorReached, PROMPTS_PER_DAY, type TierId } from "@/lib/tiers";
 
 type Phase = "loading" | "intro" | "playing" | "done";
@@ -73,6 +74,7 @@ export default function CountGame() {
   }, []);
 
   const start = useCallback(() => {
+    sfx.start();
     setResults([]);
     setIndex(0);
     setPhase("playing");
@@ -130,6 +132,7 @@ export default function CountGame() {
     } else {
       // Wrong guess: clear it and let them keep trying until time runs out.
       setInput("");
+      sfx.wrong();
       setShake(true);
       setTimeout(() => setShake(false), 350);
     }
@@ -159,6 +162,19 @@ export default function CountGame() {
 
   const problem = problems[index];
   const secondsLeft = Math.ceil(remaining);
+
+  // Sounds: tick in the last 5 seconds, a tune when the day is done.
+  const lastTick = useRef(0);
+  useEffect(() => {
+    if (phase !== "playing" || feedback || secondsLeft > 5 || secondsLeft < 1 || lastTick.current === secondsLeft) return;
+    lastTick.current = secondsLeft;
+    sfx.tick(secondsLeft);
+  }, [phase, feedback, secondsLeft]);
+  const prevPhase = useRef(phase);
+  useEffect(() => {
+    if (prevPhase.current === "playing" && phase === "done") setTimeout(() => sfx.finish(towerFloor), 600);
+    prevPhase.current = phase;
+  }, [phase, towerFloor]);
 
   return (
     <div ref={containerRef} className="fixed inset-0 overflow-hidden">

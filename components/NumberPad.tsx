@@ -1,5 +1,7 @@
 "use client";
 
+import { sfx } from "@/lib/sound";
+
 type Props = {
   onDigit: (d: string) => void;
   onBackspace: () => void;
@@ -21,7 +23,12 @@ export default function NumberPad({ onDigit, onBackspace, onSubmit, disabled }: 
             type="button"
             disabled={disabled}
             aria-label={isEnter ? "Submit" : isBack ? "Delete" : key}
-            onClick={() => (isEnter ? onSubmit() : isBack ? onBackspace() : onDigit(key))}
+            onClick={() => {
+              if (!isEnter) sfx.click();
+              if (isEnter) onSubmit();
+              else if (isBack) onBackspace();
+              else onDigit(key);
+            }}
             className={`px-btn h-11 text-[16px] sm:h-12 sm:text-[18px] ${
               isEnter
                 ? "bg-gold text-ink"
